@@ -14,6 +14,3 @@ A desenvolvimento de uma aplicação web utilizando SPA torna-se mais indicado t
 
 ##   - Custos e Benefícios
 Desenvolvimento web não possuíra custo, pois é um projeto voltado para um trabalho acadêmico
-
-##   - Riscos
-A quantidade de tempo prevista pode não ser o suficiente para o desenvolvimento ou entregas da aplicação
