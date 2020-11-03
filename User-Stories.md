@@ -7,3 +7,6 @@
 
  ### 3- Sou Felipe Oliveira, surfista, e gostaria de ser notificado sobre a previsão do tempo de minha cidade para escolher os melhores dias de maré
  - Deverá existir uma notificação por push de atualização do tempo da cidade adicionada pelo usuário
+
+### 4 - Eu, Firmino de Assis, como agricultor de soja, gostaria de consultar a previsão do tempo na minha cidade, para me antecipar, com relação à colheita que devo fazer, para evitar perdas na minha safra
+- Deverá existir uma previsão do tempo estendida, na plataforma
