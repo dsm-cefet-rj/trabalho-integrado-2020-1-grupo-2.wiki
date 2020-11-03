@@ -1,6 +1,4 @@
-# User Stories
-
-  ### 1- Eu, Rogério da Silva, como um piloto de avião, gostaria de consultar a temperatura de cidades específicas para organizar minhas viagens
+ ### 1- Eu, Rogério da Silva, como um piloto de avião, gostaria de consultar a temperatura de cidades específicas para organizar minhas viagens
   - Deverão ser exibidas as cidades pesquisadas pelo usuário
 
  ### 2- Meu nome é Fernanda, sou cantora, e devo organizar meus shows de acordo com a previsão do tempo para conseguir me deslocar com os melhores voos sem preocupação
