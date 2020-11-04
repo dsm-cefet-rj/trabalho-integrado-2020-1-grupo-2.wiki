@@ -1,1 +1,1 @@
-##Aplicativo Light tempo
+Aplicativo Light tempo
