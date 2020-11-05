@@ -48,14 +48,16 @@
 # Matriz CRUD
 
 | Funcionalidade \ Entidade | Usuário | Cidade |
-|:-------------------------:|:-------:|:------:|
+| :-----------------------: | :-----: | :----: |
 |      Criar uma Conta      |    C    |        |
 |    Entrar em uma Conta    |    R    |        |
+|     Editar uma Conta      |    U    |        |
+|     Deletar uma Conta     |    D    |        |
 |       Sair da Conta       |         |        |
-|      Pesquisar Cidade     |         |        |
-|      Adicionar Cidade     |         |    C   |
-|     Selecionar Cidade     |         |    R   |
-|       Excluir Cidade      |         |    D   |
-|  Excluir todas as Cidades |         |    D   |
-|        Acessar Nota       |         |        |
-|        Salvar Nota        |         |    U   |
+|     Pesquisar Cidade      |         |        |
+|     Adicionar Cidade      |         |   C    |
+|     Selecionar Cidade     |         |   R    |
+|      Excluir Cidade       |         |   D    |
+| Excluir todas as Cidades  |         |   D    |
+|       Acessar Nota        |         |        |
+|        Salvar Nota        |         |   U    |
