@@ -39,4 +39,15 @@
 
 # Matriz CRUD
 
-<p align="center"><img src="https://i.imgur.com/4I587a3.png" alt="CRUD"></p>
+| Funcionalidade \ Entidade | Usuário | Cidade |
+|:-------------------------:|:-------:|:------:|
+|      Criar uma Conta      |    C    |        |
+|    Entrar em uma Conta    |    R    |        |
+|       Sair da Conta       |         |        |
+|      Pesquisar Cidade     |         |        |
+|      Adicionar Cidade     |         |    C   |
+|     Selecionar Cidade     |         |    R   |
+|       Excluir Cidade      |         |    D   |
+|  Excluir todas as Cidades |         |    D   |
+|        Acessar Nota       |         |        |
+|        Salvar Nota        |         |    U   |
