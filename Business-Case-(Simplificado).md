@@ -1,3 +1,6 @@
+##  - Justificativa do projeto
+Devido ao aumento da tecnologia, a informação e a globalização se difundiu fortemente pelo mundo, saber o que está acontecendo em outros países tornou-se algo cotidiano. Viagens acontecem o tempo inteiro e com essa rotina precisa-se estar bem informado a respeito do clima. Para essa ideia ser possível esse projeto se propõe a desenvolver um modelo tecnológico de consulta de previsões do tempo pelo mundo.  
+
 ##  - Objetivos deste documento
 Determinar a viabilidade econômica e técnica do projeto, classificando o mesmo no portfólio de projetos.
 
