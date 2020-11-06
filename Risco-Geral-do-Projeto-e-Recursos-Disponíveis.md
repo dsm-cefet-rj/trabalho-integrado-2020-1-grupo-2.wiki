@@ -9,6 +9,7 @@
 
 ### Recursos
 - Funcionários
+  
   *Desenvolvedores(2): Cássio Fernando, Allan José
 
   *Gerentes de projeto(4): Jorge Gabriel, Jean Pierre, Lucas Jorge, Rodrigo
