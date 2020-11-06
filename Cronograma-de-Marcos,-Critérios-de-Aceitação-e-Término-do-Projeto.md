@@ -10,7 +10,6 @@
 O projeto será aceito quando a plataforma tiver as seguintes funcionalidades:
 - Busca e adição de cidades no board de previsão do tempo
 - Possibilidade de cadastro padrão de usuários na plataforma
-- Possibilidade de convite de usuários para a plataforma
 
 
 # Término do Projeto
