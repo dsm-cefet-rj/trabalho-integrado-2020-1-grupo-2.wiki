@@ -5,7 +5,7 @@ Devido ao aumento da tecnologia, a informação e a globalização se difundiu f
 Determinar a viabilidade econômica e técnica do projeto, classificando o mesmo no portfólio de projetos.
 
 ##   - Declaração do problema ou necessidade
-A necessidade que os usuários possuem é a de uma plataforma fácil e intuitiva de previsão do tempo, que os ajude a se organizar melhor (tentando antecipar eventos, de modo que tenham a possibilidade de se organizarem de maneira mais assertiva).
+A necessidade que os usuários possuem trata-se da ausência de uma plataforma fácil e intuitiva de previsão do tempo, que ajude a organizar melhor tentando antecipar eventos, de modo que tenham a possibilidade de se organizarem de maneira mais assertiva.
 
 ##   - Opções de solução
 - Confecção de um software de alta performance
@@ -15,8 +15,10 @@ A necessidade que os usuários possuem é a de uma plataforma fácil e intuitiva
 ##   - Recomendação de solução
 O desenvolvimento de uma aplicação web utilizando SPA torna-se mais indicado tendo em vista o custo e o tempo a serem gastos.
 
-##   - Custos e Benefícios
+##   - Custos
 Desenvolvimento web não possuíra custo, pois é um projeto de desenvolvimento acadêmico.
+
+## -  Benefícios
 Como benefícios, pode-se destacar, além de menor tempo de acesso à plataforma, opções de customização para pessoas e empresas, com a customização da área pretendida pelos usuários e adição de mais de uma área, para análises simultâneas, com notificações e alertas integrados, de acordo com a demanda do usuário.
 
 ## - Demanda de Mercado
