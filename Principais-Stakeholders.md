@@ -8,4 +8,4 @@
 
 - Usuários (pessoas físicas e empresas)
 - Empresários (acionistas)
-- Empresas de voo
+- Empresas de voo (gol, Latam)
