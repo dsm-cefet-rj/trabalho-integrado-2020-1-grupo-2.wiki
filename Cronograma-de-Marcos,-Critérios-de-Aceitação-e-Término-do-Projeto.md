@@ -10,7 +10,7 @@
 O projeto será aceito quando a plataforma tiver as seguintes funcionalidades:
 - Busca e adição de cidades no board de previsão do tempo
 - Possibilidade de cadastro padrão de usuários na plataforma
-
+- Possibilidade de adicionar notas pessoais do usuário
 
 # Término do Projeto
 O projeto será aceito como entregue e terminado após todas as fases serem concluídas (Front e Back-end) e seus testes forem devidamente aprovados, dentro dos critérios de aceitação.
