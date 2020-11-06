@@ -7,6 +7,5 @@
 # Externos:
 
 - Usuários (pessoas físicas e empresas)
-- Concorrentes
-- Mídia
 - Empresários (acionistas)
+- Empresas de voo
