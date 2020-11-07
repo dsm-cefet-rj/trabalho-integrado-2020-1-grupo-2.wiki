@@ -1,6 +1,8 @@
 # História 1
 **Como um** usuário da aplicação
+
 **Gostaria de** poder acessar o sistema sem precisar fazer login
+
 **De forma que** eu tenha acesso mais rápido à plataforma
 
 # História 2
