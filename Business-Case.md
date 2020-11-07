@@ -45,18 +45,5 @@ Com o crescimento da plataforma em escala comercial, por outro lado, alguns cust
 Como benefícios, pode-se destacar, além de menor tempo de acesso à plataforma, opções de customização para pessoas e empresas, com a customização da área pretendida pelos usuários e adição de mais de uma área, para análises simultâneas, com notificações e alertas integrados, de acordo com a demanda do usuário.
 
 
-# Riscos
-Dentre os principais riscos envolvidos, destacam-se:
-- A quantidade de tempo prevista pode atrasar o desenvolvimento ou entregas
-- Problemas relacionados a funcionalidades e design podem ocasionar atrasos
-- Possibilidade de falta de conhecimento técnico da linguagem e/ou framework específico pode tornar a curva de execução do projeto mais lenta
-- Necessidade de adição de funcionalidades adicionais pode atrasar o projeto
-- Saída de um colaborador-chave da organização
-- Número de erros encontrados durante testes maior ou menor do que o esperado
-- Produtividade abaixo do planejado
-
-
-
-
 # Mensuração dos Benefícios
 Os benefícios podem ser mensurados no tempo de acesso e na quantidade de áreas que podem ser adicionadas para previsão simultânea.
