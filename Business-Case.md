@@ -3,7 +3,7 @@ O presente documento tem por objetivo realizar a descrição inicial do projeto,
 
 
 # Necessidade
-O contexto em que a ideia do projeto se originou é de aumento exponencial de tecnologias e de tráfego de informações, em um processo de globalização já difundido. Desse modo, saber o que está acontecendo em ambientes próximos ou não (cidades, estados e países) tornou-se algo estrategicamente importante, a fim de permitir que pessoas e organizações visualizem cenários e se planejem de forma mais assertiva. Dentre algumas informações necessárias para alguns tipos de planejamento, destaca-se a necessidade de estar bem informado a respeito do clima.
+O contexto em que a ideia do projeto se originou foi de aumento exponencial de tecnologias e de tráfego de informações, em um processo de globalização já difundido. Desse modo, saber o que está acontecendo em ambientes próximos ou não (cidades, estados e países) tornou-se algo estrategicamente importante, a fim de permitir que pessoas e organizações visualizem cenários e se planejem de forma mais assertiva. Dentre algumas informações necessárias para alguns tipos de planejamento, destaca-se a necessidade de estar bem informado a respeito do clima.
 
 Dentre alguns cenários em que esse tipo de informação é importante, destacam-se planejamentos pessoais (por exemplo, para planejamento de viagens) e organizacionais (planejamentos de eventos, de colheita de safras, entre outros).
 
