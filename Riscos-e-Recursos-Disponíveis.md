@@ -13,7 +13,7 @@ Dentre os principais riscos envolvidos, destacam-se:
   
   *Desenvolvedores(2): Cássio Fernando, Allan José
 
-  *Gerentes de projeto(4): Jorge Gabriel, Jean Pierre, Lucas Jorge, Rodrigo
+  *Gerentes de projeto(4): Jorge Gabriel, Jean Pierre, Lucas Jorge, Rodrigo Moreira
 
   *Equipe de Teste de Softwre(3): Gabriel de Souza, Pedro Alpis e Ricardo Buçard
 
