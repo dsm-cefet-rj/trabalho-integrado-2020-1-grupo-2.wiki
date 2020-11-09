@@ -39,14 +39,14 @@ Campos de preenchimento:
 
 ## Tela 04 - Entrar
 
+<p align="center"><img src="https://i.imgur.com/57T9j6Z.png" alt="tela"></p>
+
 Campos de preenchimento:
 
 | Nome do Campo |    ID    |                          Tipo                           |
 | :-----------: | :------: | :-----------------------------------------------------: |
 |     Nome      | username |             String, menos de 63 caracteres.             |
 |     Senha     | password | String, mais de 10 caracteres. Conter letras e números. |
-
-<p align="center"><img src="https://i.imgur.com/57T9j6Z.png" alt="tela"></p>
 
 ## Tela 05 - Conta
 
