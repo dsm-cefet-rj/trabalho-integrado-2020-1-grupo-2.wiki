@@ -13,6 +13,9 @@
   - [Tela 10 - NotaCidade](#tela-10---notacidade)
 - [Matriz CRUD](#matriz-crud)
 - [Matriz Perfil](#matriz-perfil)
+- [Funcionais](#funcionais)
+- [Não Funcionais](#não-funcionais)
+- [Casos de Uso](#casos-de-uso)
 
 # Telas
 
@@ -137,3 +140,40 @@ Campos de preenchimento:
 |          Alerta Meteorológico          |     X     |    X    |
 |      Alerta de Exclusão de Conta       |           |    X    |
 | Alerta de Exclusão de Todas as Cidades |     X     |    X    |
+
+# Funcionais
+
+| Identificação |                  Nome                  | Complexidade | Estabilidade |
+| :-----------: | :------------------------------------: | :----------: | :----------: |
+|     RF01      |            Criar uma Conta             |    Média     |    Média     |
+|     RF02      |          Entrar em uma Conta           |    Média     |     Alta     |
+|     RF03      |            Editar uma Conta            |    Média     |    Média     |
+|     RF04      |           Deletar uma Conta            |    Média     |    Média     |
+|     RF05      |             Sair da Conta              |    Média     |    Média     |
+|     RF06      |            Pesquisar Cidade            |     Alta     |    Média     |
+|     RF07      |            Adicionar Cidade            |     Alta     |    Média     |
+|     RF08      |           Selecionar Cidade            |    Baixa     |     Alta     |
+|     RF09      |             Salvar Cidades             |    Média     |    Média     |
+|     RF10      |             Excluir Cidade             |    Média     |     Alta     |
+|     RF11      |        Excluir todas as Cidades        |    Média     |     Alta     |
+|     RF12      |               Criar Nota               |    Média     |     Alta     |
+|     RF13      |              Acessar Nota              |    Média     |     Alta     |
+|     RF14      |              Salvar Nota               |    Média     |     Alta     |
+|     RF15      |              Deletar Nota              |    Média     |     Alta     |
+|     RF16      |          Alerta Meteorológico          |     Alta     |    Média     |
+|     RF17      |      Alerta de Exclusão de Conta       |    Baixa     |     Alta     |
+|     RF18      | Alerta de Exclusão de Todas as Cidades |    Baixa     |     Alta     |
+
+# Não Funcionais
+
+| Identificação |                                               Descrição                                                | Complexidade | Estabilidade |
+| :-----------: | :----------------------------------------------------------------------------------------------------: | :----------: | :----------: |
+|     RNF01     |                                            Utilizar Nodejs                                             |    Média     |     Alta     |
+|     RNF02     |                                             Utilizar React                                             |    Média     |     Alta     |
+|     RNF03     |                                        O app deverá ser um PWA                                         |     Alta     |     Alta     |
+|     RNF04     |                        Obter score maior que 90 no [Web Dev](https://web.dev/)                         |     Alta     |     Alta     |
+|     RNF05     | Obter score maior que 90 no [Google Insights](https://developers.google.com/speed/pagespeed/insights/) |     Alta     |     Alta     |
+
+# Casos de Uso
+
+> Falta adicionar
