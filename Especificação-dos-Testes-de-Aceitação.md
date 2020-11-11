@@ -14,7 +14,7 @@
 #### Cenário: Usuário sem cadastro acessa o app 
 * Dado que usuário tenta acessar o app,
 * Quando entra na aplicação,
-* Então a tela exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
+* Então a [tela](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home) exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
 
 #### Cenário: Usuário está na Tela Inicial e tenta entrar como convidado 
 * Dado que o usuário não possui cadastro 
