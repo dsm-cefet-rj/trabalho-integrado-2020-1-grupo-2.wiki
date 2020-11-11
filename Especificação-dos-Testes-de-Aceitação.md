@@ -14,16 +14,16 @@
 #### Cenário: Usuário sem cadastro acessa o app 
 * Dado que usuário tenta acessar o app,
 * Quando entra na aplicação,
-* Então a tela exibe além da apresentação 3 botões: “Entrar como convi* Dado”, “Nova Conta” e “Entrar”.
+* Então a tela exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
 
-#### Cenário: Usuário está na Tela Inicial e tenta entrar como convi* Dado 
+#### Cenário: Usuário está na Tela Inicial e tenta entrar como convidado 
 * Dado que o usuário não possui cadastro 
 * E iniciou o app,
-* Quando clica no “Entrar como convi* Dado”,
+* Quando clica no “Entrar como convidado”,
 * Então é direcionado para o aplicativo com funcionalidades restritas.
 
-#### Cenário: Usuário entrou como convi* Dado e tenta acessar funcionalidade que necessita login 
-* Dado que o usuário iniciou o app como convi* Dado 
+#### Cenário: Usuário entrou como convidado e tenta acessar funcionalidade que necessita login 
+* Dado que o usuário iniciou o app como convidado 
 * Quando usuário clica em uma funcionalidade que necessita login 
 * Então é alertado que precisa entrar em sua conta.
 
