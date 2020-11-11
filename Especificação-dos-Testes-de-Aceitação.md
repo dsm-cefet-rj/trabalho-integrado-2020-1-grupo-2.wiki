@@ -162,11 +162,15 @@ E ele retorna a tela Inicial .
 > **OBS.: HÁ UM BOTÃO DE SALVAR CIDADES, PORÉM ELE É REDUNDANTE, VISTO QUE AO ADICIONAR UMA CIDADE, O USUÁRIO ESPERA QUE ELA FIQUE SALVA, JÁ QUE ELA ENTRARÁ NA LISTA DO DASHBOARD. ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE.** 
 > **ESPERA-SE UMA OUTRA SOLUÇÃO MAIS INTUITIVA E CLARA PARA QUE O USUÁRIO POSSA VISUALIZAR DETALHES DE UMA CIDADE SEM SALVÁ-LA.**
 
-#### Cenário: Usuário cadastrado recebe alerta meteorológico 
+#### Cenário: Usuário logado recebe alerta meteorológico 
 * Dado que o usuário está na tela de Dashboard, 
 * Quando alguma cidade recebe um alerta meteorologico, 
 * Então ele recebe um alerta na tela. 
 
+#### Cenário: Usuário logado acessa sua página de gerenciamento de Conta 
+* Dado que o usuário está na tela de Dashboard, 
+* Quando clica em Conta, 
+* Então é redirecionado para página de gerenciamento de Conta. 
  
 
 ## [Tela de Busca de Cidades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-07---adicionarcidade)
