@@ -9,7 +9,7 @@
 > Os testes descritos nesse documento foram roteirizados em cima das telas do protótipo v2, visto que todos os documentos foram apontados pelo time como desatualizados. Também não há histórias de usuário descritas e fornecidas pelo time até o momento de entrega desse documento.
 
 
-## [Tela Inicial]((https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home)) 
+## [Tela Inicial](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home)
 
 #### Cenário: Usuário sem cadastro acessa o app 
 * Dado que usuário tenta acessar o app,
