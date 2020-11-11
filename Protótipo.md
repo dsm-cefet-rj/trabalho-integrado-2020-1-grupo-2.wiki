@@ -89,11 +89,12 @@ Campos de preenchimento:
 
 ## Tela 10 - NotaCidade
 
-<p align="center"><img src="https://i.imgur.com/aDnEhYf.png" alt="tela"></p>
+<p align="center"><img src="https://i.imgur.com/vzMKQj0.png" alt="tela"></p>
 
-|            Nome do Campo             |    ID    |               Tipo                |
-| :----------------------------------: | :------: | :-------------------------------: |
-| Nota (Retangulo grande com rabiscos) | cityNote | String, menos de 2047 caracteres. |
+|            Nome do Campo             |     ID     |               Tipo                |
+| :----------------------------------: | :--------: | :-------------------------------: |
+| Nota (Retangulo grande com rabiscos) |  cityNote  | String, menos de 2047 caracteres. |
+|               Visitas                | cityVisits |              Number               |
 
 # Matriz CRUD
 
