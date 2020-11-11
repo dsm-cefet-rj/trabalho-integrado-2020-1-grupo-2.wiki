@@ -195,12 +195,6 @@ E ele retorna a tela Inicial .
 * Então a cidade daquele resultado é adicionada ao dashboard. 
 
  
-
-
- 
-
-## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
-
 #### Cenário: Retornar ao Dashboard 
 * Dado que o usuário está na tela de Busca de Cidade, 
 * Quando ele aperta clica no ícone de voltar “🔙”, 
@@ -236,3 +230,6 @@ E ele retorna a tela Inicial .
 * Dado que o usuário está na tela de notas sobre uma cidade e fez uma edição da nota, 
 * Quando ele clica no botão "Salvar", 
 * Então a nota não é salva e o sistema me notifica que a ação não foi concluída com sucesso.
+
+
+## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
