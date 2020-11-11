@@ -38,7 +38,7 @@
 * Então é redirecionado para a página de login.
  
 
-Tela de Cadastro 
+## Tela de Cadastro 
 
 #### Cenário: Usuário na tela de Cadastro tenta retornar a tela Inicial 
 * Dado que o usuário está na tela de Cadastro,
@@ -68,7 +68,7 @@ Tela de Cadastro
 
  
 
-Tela de Cadastro com sucesso 
+## Tela de Cadastro com sucesso 
 
 #### Cenário: Usuário na tela de Cadastro com sucesso tenta retornar a Tela Inicial 
 * Dado que o usuário está na tela de login com sucesso, 
@@ -87,7 +87,7 @@ Tela de Cadastro com sucesso
 
  
 
-Tela de Login 
+## Tela de Login 
 
 #### Cenário: Usuário tenta entrar na conta inserindo Nome e Senha corretos 
 * Dado que o usuário inseriu todos os * Dados corretamente e eles estão cadastrados, 
@@ -103,7 +103,7 @@ Tela de Login
 
  
 
-Tela Dashboard 
+## Tela Dashboard 
 
 #### Cenário: Usuário convi* Dado na tela Dashboard retorna a tela Inicial 
 * Dado que o usuário está logado 
@@ -165,7 +165,7 @@ E ele retorna a tela Inicial .
 
  
 
-Tela de Busca de Cidades 
+## Tela de Busca de Cidades 
 
 #### Cenário: Retornar ao Dashboard 
 * Dado que o usuário está na tela de Busca de Cidade, 
@@ -197,7 +197,7 @@ Tela de Busca de Cidades
 
  
 
-Tela de Detalhes da cidade 
+## Tela de Detalhes da cidade 
 
 #### Cenário: Retornar ao Dashboard 
 * Dado que o usuário está na tela de Busca de Cidade, 
