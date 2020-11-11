@@ -9,12 +9,12 @@
 > Os testes descritos nesse documento foram roteirizados em cima das telas do protótipo v2, visto que todos os documentos foram apontados pelo time como desatualizados. Também não há histórias de usuário descritas e fornecidas pelo time até o momento de entrega desse documento.
 
 
-## Tela Inicial 
+## [Tela Inicial]((https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home)) 
 
 #### Cenário: Usuário sem cadastro acessa o app 
 * Dado que usuário tenta acessar o app,
 * Quando entra na aplicação,
-* Então a [tela](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home) exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
+* Então a tela exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
 
 #### Cenário: Usuário está na Tela Inicial e tenta entrar como convidado 
 * Dado que o usuário não possui cadastro 
@@ -38,7 +38,7 @@
 * Então é redirecionado para a página de login.
  
 
-## Tela de Cadastro 
+## [Tela de Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-02---criarnovaconta) 
 
 #### Cenário: Usuário na tela de Cadastro tenta retornar a tela Inicial 
 * Dado que o usuário está na tela de Cadastro,
@@ -68,7 +68,7 @@
 
  
 
-## Tela de Cadastro com sucesso 
+## [Tela de Cadastro com sucesso](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-03---criarnovacontasucesso) 
 
 #### Cenário: Usuário na tela de Cadastro com sucesso tenta retornar a Tela Inicial 
 * Dado que o usuário está na tela de login com sucesso, 
@@ -87,7 +87,7 @@
 
  
 
-## Tela de Login 
+## [Tela de Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-04---entrar)
 
 #### Cenário: Usuário tenta entrar na conta inserindo Nome e Senha corretos 
 * Dado que o usuário inseriu todos os * Dados corretamente e eles estão cadastrados, 
@@ -103,7 +103,7 @@
 
  
 
-## Tela Dashboard 
+## [Tela Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-06---dashboard)
 
 #### Cenário: Usuário convi* Dado na tela Dashboard retorna a tela Inicial 
 * Dado que o usuário está logado 
@@ -165,7 +165,7 @@ E ele retorna a tela Inicial .
 
  
 
-## Tela de Busca de Cidades 
+## [Tela de Busca de Cidades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-07---adicionarcidade)
 
 #### Cenário: Retornar ao Dashboard 
 * Dado que o usuário está na tela de Busca de Cidade, 
@@ -197,7 +197,7 @@ E ele retorna a tela Inicial .
 
  
 
-## Tela de Detalhes da cidade 
+## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
 
 #### Cenário: Retornar ao Dashboard 
 * Dado que o usuário está na tela de Busca de Cidade, 
@@ -208,12 +208,13 @@ E ele retorna a tela Inicial .
 > ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE. 
 
  
-
+## [Tela de Notas da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-09---notascidade)
 #### Cenário: Usuário com cadastro clica no botão de notas sobre uma cidade 
 * Dado que o usuário está acessando informações detalhadas de uma cidade da minha lista, 
 * Quando ele clica no botão de notas, 
 * Então carrega a página de notas. 
 
+## [Tela de Editar Nota da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-10---notacidade)
 #### Cenário: Editar nota sobre uma cidade 
 * Dado que o usuário está na tela de notas sobre uma cidade, 
 * Quando ele clica no botão “Editar”, 
