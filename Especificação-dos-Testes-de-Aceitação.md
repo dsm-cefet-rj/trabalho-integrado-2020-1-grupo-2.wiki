@@ -204,11 +204,14 @@ E ele retorna a tela Inicial .
 > ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE. 
 
  
-## [Tela de Notas da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-09---notascidade)
+## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
 #### Cenário: Usuário com cadastro clica no botão de notas sobre uma cidade 
 * Dado que o usuário está acessando informações detalhadas de uma cidade da minha lista, 
 * Quando ele clica no botão de notas, 
 * Então carrega a página de notas. 
+
+## [Tela de Notas da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-09---notascidade)
+
 
 ## [Tela de Editar Nota da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-10---notacidade)
 #### Cenário: Editar nota sobre uma cidade 
@@ -232,4 +235,3 @@ E ele retorna a tela Inicial .
 * Então a nota não é salva e o sistema me notifica que a ação não foi concluída com sucesso.
 
 
-## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
