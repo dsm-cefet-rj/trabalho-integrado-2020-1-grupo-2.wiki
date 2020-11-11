@@ -130,7 +130,9 @@ E ele retorna a tela Inicial .
 #### Cenário: Usuário remove uma cidade cadastrada 
 * Dado que uma cidade está cadastrada na Dashboard, 
 * Quando o usuário aperta o ícone de lixeira no container dessa cidade, 
-* Então o container dessa cidade é removido da lista de cidades do Dashboard. 
+* Então um aviso de que o container dessa cidade será removido é exibido
+  * Se o usuário confirmar, a cidade é removida. 
+  * Se o usuário cancelar, ele retorna ao Dashboard sem alterações.
 
  
 
