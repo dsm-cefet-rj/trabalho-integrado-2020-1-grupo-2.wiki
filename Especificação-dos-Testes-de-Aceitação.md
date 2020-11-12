@@ -176,10 +176,6 @@
   *Se tiver alguma cidade, verá o resumo dela
   *Se não tiver nenhuma cidade, verá mensagem indicando que não há cidades adicionadas
 
-#### Cenário: Usuário logado acessa com detalhes de cidade 
-* Dado que o usuário está na tela de Dashboard, 
-* Quando clica em container de cidade, 
-* Então é redirecionado para página de ClimaCidade com informações detalhadas. 
 
 ## [Tela de Busca de Cidades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-07---adicionarcidade)
 
