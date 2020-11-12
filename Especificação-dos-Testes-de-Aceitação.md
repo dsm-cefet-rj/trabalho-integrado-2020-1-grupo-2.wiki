@@ -5,289 +5,442 @@
 * Pedro Alpis Fernandes 
 * Ricardo Buçard de Castro
 
-#### Situação:
+> #### Situação:
 > Os testes descritos nesse documento foram roteirizados em cima das telas do protótipo v2, visto que todos os documentos foram apontados pelo time como desatualizados. Também não há histórias de usuário descritas e fornecidas pelo time até o momento de entrega desse documento.
 
+***
 
-## [Tela Inicial](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-01---home)
+## Funcionalidade: Home
 
-#### Cenário: Usuário sem cadastro acessa o app 
-* Dado que usuário tenta acessar o app,
-* Quando entra na aplicação,
-* Então a tela exibe além da apresentação 3 botões: “Entrar como convidado”, “Nova Conta” e “Entrar”.
+> ### Contexto:
+> * Dado que o usuário está na tela Home
 
-#### Cenário: Usuário está na Tela Inicial e tenta entrar como convidado 
-* Dado que o usuário não possui cadastro 
-* E iniciou o app,
-* Quando clica no “Entrar como convidado”,
-* Então é direcionado para o aplicativo com funcionalidades restritas.
+### Cenário: Entrar como convidado
+* Quando clica no botão Entrar como convidado
+* Então a tela Dashboard é carregada
 
-#### Cenário: Usuário entrou como convidado e tenta acessar funcionalidade que necessita login 
-* Dado que o usuário iniciou o app como convidado 
-* Quando usuário clica em uma funcionalidade que necessita login 
-* Então é alertado que precisa entrar em sua conta.
+### Cenário: Acessar página de criação de nova conta
+* Quando clica no botão Nova Conta
+* Então a tela CriarNovaConta é carregada
+    
+### Cenário: Acessar página de login
+* Quando clica no botão Entrar
+* Então a tela Entrar é carregada
 
-#### Cenário: Usuário tenta acessar página de criar conta 
-* Dado que o usuário iniciou o app,
-* Quando usuário clica em "Nova Conta", 
-* Então é redirecionado para página de Criação de Conta. 
 
-#### Cenário: Usuário acessa página de login,
-* Dado que o usuário iniciou o app,
-* Quando o usuário clica em "Entrar",
-* Então é redirecionado para a página de login.
- 
 
-## [Tela de Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-02---criarnovaconta) 
+## Funcionalidade: Criar Nova Conta
 
-#### Cenário: Usuário na tela de Cadastro tenta retornar a tela Inicial 
-* Dado que o usuário está na tela de Cadastro,
-* Quando clica no ícone de voltar “🔙”, 
-* Então é redirecionado a tela Inicial. 
+Visitante acessa a tela Home e clica em Nova Conta para prosseguir e criar conta
 
- 
+> ### Contexto:
+> * Dado que o usuario está na Tela Home
 
-#### Cenário: Usuário sem cadastro tenta criar conta entra com Nome, E-mail, Senha e Confirmar Senha corretos e tenta entrar 
-* Dado que o usuário inseriu todos os * Dados corretamente, 
-* Quando clica em “Criar Conta”, 
-* Então sua conta é criada e é redirecionado para página de Cadastro com Sucesso. 
+### Cenário: Usuário tenta criar conta com Nome,   * E -mail, Senha e Confirmar Senha válidos e   * E -mail não cadastrado no sistema
+* Dado que o usuário inseriu todos os dados corretamente
+* Quando ele clica no botão Criar Conta
+* Então sua conta é criada e cadsatrada no sistema
+  * E  a tela CriarNovaContaSucesso é exibida
 
- 
+### Cenário: Usuário tenta criar conta com Nome ou   * E -mail ou Senha ou Confirmar Senha inválidos
+* Dado que o usuário inseriu um ou mais dados inválidos
+* Quando ele clica em Criar Conta
+* Então recebe uma mensagem informando que a conta não foi criada com sucesso
 
-#### Cenário: Usuário com ou sem cadastro tenta criar conta com Nome ou E-mail ou Senha ou Confirmar Senha incorretos  
-* Dado que o usuário inseriu um ou mais * Dados inválidos, 
-* Quando clica em “Criar Conta”, 
-* Então recebe uma mensagem de Erro. 
+### Cenário: Usuário tenta criar conta com   * E -mail já cadastrado
+* Dado que o usuário inseriu   * E -mail pertencentes a um usuário já cadastrado no sistema
+* Quando ele clica em Entrar
+* Então recebe mensagem de Usuário já cadastrado
 
- 
 
-#### Cenário: Usuário com cadastro tenta criar conta com Nome, E-mail, Senha e Confirmar Senha corretos e tenta entrar 
-* Dado que o usuário inseriu * Dados pertencentes a outro usuário, 
-* Quando clica em “Entrar”, 
-* Então recebe mensagem de Usuário já cadastrado. 
 
- 
 
-## [Tela de Cadastro com sucesso](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-03---criarnovacontasucesso) 
 
-#### Cenário: Usuário na tela de Cadastro com sucesso tenta retornar a Tela Inicial 
-* Dado que o usuário está na tela de login com sucesso, 
-* Quando clica no ícone de voltar “🔙”, 
-* Então é redirecionado a tela Inicial. 
 
- 
+## Funcionalidade: Confirmar se a conta foi criada com sucesso
+Um usuário acabou de cadastrar uma nova conta válida com sucesso e o sistema está dando feedback para ele
 
-#### Cenário: Usuário tenta acessar o dashboard 
-* Dado que o usuário teve sucesso no cadastro, 
-* Quando clica em “Ir para o Dashboard”, 
-* Então é redirecionado para a tela de Dashboard. 
+### Cenário: Tela de conta criada com sucesso é exibida
+* Dado que o usuário encerrou a criação de uma conta válida com sucesso
+* Quando a tela CriarNovaContaSucesso é exibida
+* Então o usuário é informado na interface que a conta foi criada com sucesso
 
- 
+### Cenário: Abrir Dashboard
+* Dado a tela CriarNovaContaSucesso é exibida
+* Quando o usuário clica no botão Ir para o Dashboard
+* Então a tela Dashboard é exibida
 
 
- 
 
-## [Tela de Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-04---entrar)
 
-#### Cenário: Usuário tenta entrar na conta inserindo Nome e Senha corretos 
-* Dado que o usuário inseriu todos os * Dados corretamente e eles estão cadastrados, 
-* Quando clica em “entrar”, 
-* Então é redirecionado para a página de Dashboard. 
 
- 
+## Funcionalidade: Login
 
-#### Cenário: Usuário tenta entrar na conta inserindo Nome e/ou Senha incorretos 
-* Dado que o usuário inseriu um ou mais * Dados inválidos, 
-* Quando clica em “entrar”, 
-* Então recebe aviso que sua conta não foi encontrada. 
+> ### Contexto:
+> * Dado que o usuário está na tela Entrar
 
- 
 
-## [Tela Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-06---dashboard)
+### Cenário: O usuário insere login e senha válidos, corretos e correspondentes
+* Dado que o usuário inseriu nome e sua senha cadastrados e correspondentes de uma mesma conta
+* Quando ele aperta o botão Entrar
+* Então a tela Dashboard será carregada
 
-#### Cenário: Usuário convidado na tela Dashboard retorna a tela Inicial 
-* Dado que o usuário está logadoe na tela de Dashboard, 
-* Quando ele aperta clica no ícone de voltar “🔙”, 
-* Então ele retorna a tela Inicial. 
+> Não há nenhuma descrição ou especificação minimamente detalhada em qualquer documentação que descreva como esse sistema de notificação funciona.
+### Cenário: O usuário tenta logar com um nome não cadastrado
+* Dado o usuário inseriu um nome não cadastrado
+* Quando ele aperta o botão Entrar
+* Então será notificado que o usuário não foi encontrado
 
- 
+> Não há nenhuma descrição ou especificação minimamente detalhada em qualquer documentação que descreva como esse sistema de notificação funciona.
+### Cenário: O usuário tenta logar com uma senha incorreta
+* Dado que o usuário inseriu um nome cadastrado
+  * E  o usuário inseriu uma senha que não corresponde a conta do nome inserido
+* Quando ele aperta o botão Entrar
+* Então será notificado que a senha está incorreta
 
-#### Cenário: Usuário logado na tela Dashboard retorna a tela Inicial 
-* Dado que o usuário está logado e na tela de Dashboard, 
-* Quando ele aperta clica no ícone de voltar “🔙” 
-* Então sua conta é desconectada, e ele retorna a tela Inicial .
+### Cenário: Cadastrar nova conta
+* Quando o usuário clica no botão Cadastrar
+* Então a tela CriarNovaConta será carregada
 
- 
 
-> OBS.: NÃO FICOU CLARO ATÉ O MOMENTO DA ENTREGA DESTE DOCUMENTO QUAIS DIFERENÇAS EXATAS OCORREM NA TELA DE DASHBOARD QUANDO O USUÁRIO ENTRA COMO CONVIDADO.
-> O TIME DE TESTES PRECISARÁ DE MAIS DETALHES QUANDO O PROTÓTIPO DA 2ª VERSÃO ESTIVER CORRETAMENTE DEFINIDO E DOCUMENTADO. 
 
- 
 
-#### Cenário: Usuário remove uma cidade cadastrada 
-* Dado que uma cidade está cadastrada na Dashboard, 
-* Quando o usuário aperta o ícone de lixeira no container dessa cidade, 
-* Então um aviso de que o container dessa cidade será removido é exibido
-  * Se o usuário confirmar, a cidade é removida. 
-  * Se o usuário cancelar, ele retorna ao Dashboard sem alterações.
 
- 
 
-#### Cenário: Usuário remove todas as cidades cadastradas 
-* Dado que há uma ou mais cidades cadastradas na Dashboard ,
-* Quando o usuário aperta o botão “Deletar todas as cidades”, 
-* Então um aviso de que todas as cidades serão removidas é exibido 
-  * Se o usuário confirmar, todas as cidades são removidas. 
-  * Se o usuário cancelar, ele retorna ao Dashboard sem alterações. 
 
- 
 
-#### Cenário:  Botão de Adicionar cidade no Dashboard 
-* Dado que o usuário está na tela de Dashboard, 
-* Quando ele aperta o botão de Adicionar cidade, 
-* Então ele é direcionado para a tela de Busca de cidade. 
 
- 
 
-#### Cenário: Usuário com cadastrado visualiza informações detalhadas de uma cidade 
-* Dado que o usuário está na tela de Dashboard, 
-* Quando ele seleciona uma cidade adicionada, 
-* Então ele é direcionado para tela de Detalhes da cidade. 
 
- 
 
-> **OBS.: HÁ UM BOTÃO DE SALVAR CIDADES, PORÉM ELE É REDUNDANTE, VISTO QUE AO ADICIONAR UMA CIDADE, O USUÁRIO ESPERA QUE ELA FIQUE SALVA, JÁ QUE ELA ENTRARÁ NA LISTA DO DASHBOARD. ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE.** 
-> **ESPERA-SE UMA OUTRA SOLUÇÃO MAIS INTUITIVA E CLARA PARA QUE O USUÁRIO POSSA VISUALIZAR DETALHES DE UMA CIDADE SEM SALVÁ-LA.**
+## Funcionalidade: Conta
 
-#### Cenário: Usuário logado recebe alerta meteorológico 
-* Dado que o usuário está na tela de Dashboard, 
-* Quando alguma cidade recebe um alerta meteorologico, 
-* Então ele recebe um alerta na tela. 
+### Cenário: Usuário insere com Nome válido
+* Dado que o usuário está na tela de Conta
+  * E  entra com Nome válido,
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta é atualizada com o Novo nome
 
-#### Cenário: Usuário logado acessa sua página de gerenciamento de Conta 
-* Dado que o usuário está na tela de Dashboard, 
-* Quando clica em Conta, 
-* Então é redirecionado para página de gerenciamento de Conta. 
+### Cenário: Usuário insere Nome inválido
+* Dado que o usuário está na tela de Conta e entra com Nome inválido
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta não é atualizada com o Novo nome
 
-#### Cenário: Usuário logado acessa sua Dashboard e visualiza resumo climático de cada cidade
-* Dado que o usuário está na tela de Dashboard, 
-* Quando observa a tela, 
-* Então vê o resumo climático
-  *Se tiver alguma cidade, verá o resumo dela
-  *Se não tiver nenhuma cidade, verá mensagem indicando que não há cidades adicionadas
+### Cenário: Usuário insere Email válido
+* Dado que o usuário está na tela de Conta 
+  * E  entra com Email válido
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta é atualizada com o Novo nome
 
+### Cenário: Usuário insere Email inválido
+* Dado que o usuário está na tela de Conta 
+  * E  entra com Email inválido
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta não é atualizada com o Novo nome
 
-## [Tela de Busca de Cidades](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-07---adicionarcidade)
+### Cenário: Usuário insere Senha e Confirmar senha iguais e válidos e Senha antiga correta
+* Dado que o usuário está na tela de Conta
+  * E  entra com os valor de Senha
+  * E  Confirmar Senha iguais
+  * E  Senha antiga correta
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta é atualizada com a Nova senha
 
-#### Cenário: Retornar ao Dashboard 
-* Dado que o usuário está na tela de Busca de Cidade, 
-* Quando ele aperta clica no ícone de voltar “🔙”, 
-* Então ele retorna ao Dashboard. 
+### Cenário: Usuário insere Senha e Confirmar senha diferentes
+* Dado que o usuário está na tela de Conta 
+  * E  entra com valores de nova Senha
+  * E  Confirmar Senha diferentes
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta não é atualizada com a Nova senha
 
-> OBS.: HÁ UM BOTÃO IDÊNTICO AO BOTÃO DE RETORNO NESSA TELA, QUE É UTILIZADO PARA LOGOUT/RETORNO A TELA INICIAL. ALÉM DE REDUNDANTE, ESSE BOTÃO NÃO É NECESSÁRIO NESSE CONTEXTO E PODE SER REMOVIDO. 
-> ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE. 
+### Cenário: Usuário insere Senha e Confirmar senha inválidos
+* Dado que o usuário está na tela de Conta 
+  * E  entra com valores de nova Senha
+  * E  Confirmar Senha inválidos
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta não é atualizada com a Nova senha
 
- 
+### Cenário: Usuário insere Senha antiga incorreta
+* Dado que o usuário está na tela de Conta
+  * E  entra com valor de Senha antiga incorreta
+* Quando ele clica no botão Salvar Mudanças
+* Então a conta não é atualizada com a Nova senha
 
-#### Cenário: Buscar uma cidade 
-* Dado que o usuário inseriu o nome da cidade que deseja, 
-* Quando apertar no ícone de buscar, 
-* Então resultados correspondentes serão exibidos. 
+### Cenário: Usuário cadastrado que quer deletar conta e confirma a deleção
+* Dado que o usuário está na tela de Conta
+* Quando ele clica no botão Deletar Conta
+  * E  recebe o alerta
+  * E  confirma
+* Então conta será deletada
 
-> OBS.: A DOCUMENTAÇÃO NÃO INFORMA CRITÉRIOS DE REJEIÇÃO DA CAIXA DE ENTRADA DE TEXTO OU OS CRITÉRIOS DE EXIBIÇÃO DO RESULTADO DE BUSCA. É IMPOSSÍVEL DESCREVER TESTES CONSIDERANDO ESSES DETALHES NO MOMENTO.  
-> O TIME DE TESTES PRECISARÁ DE MAIS DETALHES * Quando O PROTÓTIPO DA 2ª VERSÃO ESTIVER CORRETAMENTE DEFINIDO E DOCUMENTADO. 
+### Cenário: Usuário cadastrado que quer deletar conta e não confirma a deleção
+* Dado que o usuário está na tela de Conta
+* Quando ele clica no botão Deletar Conta
+  * E  recebe o alerta
+  * E  cancela
+* Então a operação de Deletar Conta será cancelada
 
- 
 
-#### Cenário: Usuário adiciona um resultado de busca ao Dashboard 
-* Dado que a busca do usuário retornou um ou mais resultados válidos, 
-* Quando o usuário clica em um dos resultados, 
-* Então a cidade daquele resultado é adicionada ao dashboard. 
 
- 
-#### Cenário: Retornar ao Dashboard 
-* Dado que o usuário está na tela de Busca de Cidade, 
-* Quando ele aperta clica no ícone de voltar “🔙”, 
-* Então ele retorna ao Dashboard. 
 
-> OBS.: HÁ UM BOTÃO IDÊNTICO AO BOTÃO DE RETORNO NESSA TELA, QUE É UTILIZADO PARA LOGOUT/RETORNO A TELA INICIAL. ALÉM DE REDUNDANTE, ESSE BOTÃO NÃO É NECESSÁRIO NESSE CONTEXTO E PODE SER REMOVIDO. 
-> ESSE FLUXO INDICADO NA DOCUMENTAÇÃO QUE RECEBEMOS FOI REPROVADO COM BASE NA USABILIDADE. 
 
- 
-## [Tela de Detalhes da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-08---climacidade)
-#### Cenário: Usuário com cadastro clica no botão de notas sobre uma cidade 
-* Dado que o usuário está acessando informações detalhadas de uma cidade da minha lista, 
-* Quando ele clica no botão de notas, 
-* Então carrega a página de notas. 
 
-## [Tela de Notas da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-09---notascidade)
-#### Cenário: Usuário com cadastro quer criar uma nota 
-* Dado que o usuário está na página de notas, 
-* Quando ele clica no botão "Criar Nova nota", 
-* Então é redirecionado para página de criação de notas.
 
-## [Tela de Editar Nota da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-10---notacidade)
-#### Cenário: Editar nota sobre uma cidade 
-* Dado que o usuário está na tela de notas sobre uma cidade, 
-* Quando ele clica no botão “Editar”, 
-* Então carrega um input para edição da nota .
 
- 
 
-#### Cenário: Salvar nota sobre uma cidade 
 
-* Dado que o usuário está na tela de notas sobre uma cidade e fez uma edição da nota, 
-* Quando ele clica no botão "Salvar", 
-* Então a nota é salva e o sistema me notifica que a ação foi concluída com sucesso. 
 
- 
 
-#### Cenário: Erro ao salvar uma nota sobre uma cidade 
-* Dado que o usuário está na tela de notas sobre uma cidade e fez uma edição da nota, 
-* Quando ele clica no botão "Salvar", 
-* Então a nota não é salva e o sistema me notifica que a ação não foi concluída com sucesso.
+## Funcionalidade: Dashboard
 
+Apresenta uma lista de cidades selecionadas e/ou salvas pelo usuário, permitindoq ue ele edite seus detalhes.
 
-## [Tela de gerenciamento de Conta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-05---conta)
+### Cenário: Exibir listagem de cidades
+* Dado que o usuário está logado
+* Quando a tela de Dashboard é acessada
+* Então as cidades salvas pelo usuário são exibidas na listagem do Dashboard
+  * E  um resumo climático de cada cidade é exibido
 
-#### Cenário: Usuário logado que entra com Nome válido
-* Dado que o usuário está na tela de Conta e entra com Nome válido, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta é atualizada com o Novo nome.
+> Não há nenhuma descrição ou especificação minimamente detalhada em qualquer documentação que descreva como esse sistema de alerta meterológico funciona.
+### Cenário: Receber alerta meterológico de uma cidade
+* Dado que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade exibida na tela de Dashboard
+* Quando uma das cidades listada no Dashboard recebe um alerta meterológico
+* Então o usuário recebe um alerta com as informações recebidas
 
-#### Cenário: Usuário logado que entra com Nome inválido
-* Dado que o usuário está na tela de Conta e entra com Nome inválido, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta não é atualizada com o Novo nome.
+### Cenário: Selecionar uma cidade listada no Dashboard
+* Dado que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade exibida na tela de Dashboard
+* Quando o usuário clica numa das cidades listadas no Dashboard
+* Então a tela ClimaCidade é exibida
+  * E  as informações correspondentes da cidade selecionada são exibidas na tela ClimaCidade
 
-#### Cenário: Usuário logado que entra com Email válido
-* Dado que o usuário está na tela de Conta e entra com Email válido, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta é atualizada com o Novo nome.
+### Cenário: Deletar uma cidade do Dashboard
+* Dado que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade exibida na tela de Dashboard
+* Quando o usuário clica no ícone de deletar cidade
+* Então a cidade removida não é mais exibida na tela de Dashboard
 
-#### Cenário: Usuário logado que entra com Email inválido
-* Dado que o usuário está na tela de Conta e entra com Email inválido, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta não é atualizada com o Novo nome.
+### Cenário: Abrir busca de cidades
+* Dado que é exibida a tela Dashboard
+* Quando o usuário clica no botão "Adicionar cidade"
+* Então a tela AdicionarCidade é exibida
 
-#### Cenário: Usuário logado que entra com Senha e Confirmar senha iguais e válidos e Senha antiga correta
-* Dado que o usuário está na tela de Conta e entra com os valores válidos, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta é atualizada com a Nova senha.
+> Ainda não recebemos uma documentação detalhando como tratar a confirmação da exclusão, então não podemos especificar o teste adequadamente.
+### Cenário: Tentar deletar todas as cidades confirmando a exclusão
+* Dado que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade exibida na tela de Dashboard
+* Quando o usuário clica no botão "Deletar todas as cidades"
+  * E  confirmar a exclusão
+* Então nenhuma cidade é exibida na tela de Dashboard
 
-#### Cenário: Usuário logado que entra com Senha e Confirmar senha diferentes ou inválidos
-* Dado que o usuário está na tela de Conta e entra com valores de nova senha inválidos, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta não é atualizada com a Nova senha.
+### Cenário: Tentar deletar todas as cidades cancelando a exclusão
+* Dado que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade exibida na tela de Dashboard
+* Quando o usuário clica no botão "Deletar todas as cidades"
+  * E  cancelo a exclusão
+* Então todas as cidades exibidas antes das ações de exclusão devem permanecer exibidas na tela de Dashboard
 
-#### Cenário: Usuário logado que entra com Senha antiga incorreta
-* Dado que o usuário está na tela de Conta e entra com valor de senha antiga incorreta, 
-* Quando ele clica no botão "Salvar Mudanças", 
-* Então a conta não é atualizada com a Nova senha.
+### Cenário: Salvar cidades numa conta logada
+* Dado que o usuário está logado
+  * E  que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade salva em sua conta e exibida na tela de Dashboard
+* Quando o usuário clica no botão "Salvar cidades"
+* Então todas as cidades exibidas devem permanecer na tela de Dashboard do usuário
+  * E  todas as cidades exibidas devem permanecer salvas em sua conta logada
 
-#### Cenário: Usuário logado que quer deletar conta
-* Dado que o usuário está na tela de Conta e quer deletar sua conta, 
-* Quando ele clica no botão "Deletar Conta", 
-* Então recebe alerta
-  * Se o usuário confirmar, a conta será deletada
-  * Se cancelar, a operação de deletar a conta será cancelada
+### Cenário: Salvar cidades numa conta convidada
+* Dado que o usuário está usando uma conta convidada, ou seja, não está logado
+  * E  que é exibida a tela de Dashboard
+  * E  há pelo menos uma cidade sexibida na tela de Dashboard
+* Quando o usuário clica no botão "Salvar cidades"
+* Então um alerta de que ele precisa estar de uma conta será exibido
+
+### Cenário: Botão de gerenciamento de conta
+* Dado que é exibida a tela de Dashboard
+* Quando o usuário clica no botão "Conta"
+* Então a tela Conta é exibida
+
+
+
+
+
+
+
+
+
+
+
+## Funcionalidade: Adicionar cidade
+
+### Cenário: Buscar uma cidade válida e existente no sistema
+* Dado que o usuário está na tela AdicionarCidade
+  * E  inseriu o nome de uma cidade válido
+* Quando ele clica no ícone de buscar
+* Então resultados correspondentes serão exibidos
+
+### Cenário: Buscar uma cidade válida e não existente no sistema
+* Dado que o usuário está na tela AdicionarCidade
+  * E  inseriu o nome de uma cidade válido
+  * E  nenhuma cidade correspondente consta no sistema
+* Quando ele clica no ícone de buscar
+* Então nenhuma cidade será exibida no resultado da busca
+
+> A única indicação de limitação do texto de busca da cidade é a quantidade de caracteres porém a documentação não indica se o usuário será capaz de ultrapassaar esse limite por isso consideramos que essa ação é possível e deve ser tratada.
+### Cenário: Buscar uma cidade inválida
+* Dado que o usuário está na tela AdicionarCidade
+  * E  inseriu o nome de uma cidade inválido
+* Quando ele clica no ícone de buscar
+* Então usuário será notificado que inseriu uma busca inválida
+
+### Cenário: Usuário adiciona um resultado de busca ao Dashboard
+* Dado que o usuário está na tela AdicionarCidade
+  * E  realizou uma busca que retornou um ou mais resultados válidos,
+* Quando o usuário clica em um dos resultados,
+* Então a cidade daquele resultado é adicionada ao dashboard
+  * E  a tela Dashboard é exibida
+
+
+
+
+
+## Funcionalidade: Detalhes de uma Cidade
+
+### Cenário: Exibir Detalhes de uma cidade
+* Dado que o usuário selecionou uma cidade na tela Dashboard
+* Quando carrega a tela ClimaCidade
+* Então é exibido nome e informações detalhadas da cidade selecionada
+
+### Cenário: Editar notas da cidade
+* Dado que a tela ClimaCidade é exibida
+* Quando o usuário clica no botão de Notas da cidade
+* Então a tela NotasCidade é exibida
+
+
+
+
+
+
+
+
+
+## Funcionalidade: Gerenciar Notas
+Um usuário é capaz de criar, editar e excluir notas sobre uma cidade salva 
+
+> ### Contexto: 
+> * Dado que o usuário está logado 
+> Eque temos notas cadastradas
+
+### Cenário: Editar nota existente
+* Dado que a tela NotasCidade é exibida
+  * E  há pelo menos uma nota cadastrada exibida na listagem de notas
+* Quando o usuário seleciona uma nota
+* Então carrega a tela NotaCidade
+  * E  os dados da nota selecionada são exibidos na tela NotaCidade
+
+### Cenário: Usuário logado tenta criar nova nota
+* Dado que o usuário está na tela NotasCidade
+* Quando clica no botão Criar Nova Nota
+* Então carrega a tela NotaCidade 
+  * E  uma nota é criada
+
+> Visto que convidados não podem criar notas, não faz sentido um usuário desse tipo ter acesso a essa tela e esse tratamento existir porém foi pedido na documentação do protótipo
+### Cenário: Usuário convidado acessa página de Notas
+* Dado que o usuário está usando uma conta convidada, ou seja, não está logado
+* Quando clica a tela NotasCidade é exibida
+* Então o botão Criar nova nota não é exibido
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Funcionalidade: Editar Notas
+Um usuário é capaz de criar, editar e excluir notas sobre uma cidade salva 
+
+> ### Contexto:
+> * Dado que o usuário selecionou criar ou editar uma nota na tela NotasCidade
+> Ea tela NotaCidade é exibida
+
+### Cenário: Entrar no modo de edição de texto de notas
+* Quando o usuário clica no botão Editar
+* Então o campo do texto da nota exibida se torna editável
+  * E  o campo de visitas da nota exibida se torna editável
+
+### Cenário: Editar visitas de cidade
+* Quando o usuário seleciona o campo visitas
+* Então abre o teclado
+  * E  o usuário pode editar o número de visitas que fez à cidade
+
+### Cenário: Salvar uma nova nota
+* Dado que o usuário editou uma nota ainda não cadastrada e salva
+* Quando clica no botão Salvar
+* Então as informações inseridas na nota são salvas
+  * E  a nota é cadastrada no sistema
+  * E  a nota estará visível na listagem de Notas na tela NotasCidade
+
+### Cenário: Salvar edição de uma nota já cadastrada e salva
+* Dado que o usuário fez edições em uma nota
+* Quando clica no botão Salvar
+* Então as edições são salvas
+  * E  o modo de edição de nota é encerrado
+
+### Cenário: Erro ao salvar uma nota sobre uma cidade
+* Dado que o usuário insriu um dado inválido em um dos campos de edição da nota
+* Quando ele clica no botão Salvar
+* Então a nota não é salva 
+  * E  o sistema notifica que a ação não foi concluída com sucesso.
+
+### Cenário: Deletar Nota
+* Quando o usuário clica no botão Deletar nota
+  * E  confirma a exclusão
+* Então a nota é removida do sistema
+  * E  é exibida a tela NotasCidade
+  * E  é exibida a mensagem de exclusão com sucesso
+  * E  a nota excluída não é exibida na lista de notas
+
+
+
+
+
+
+
+
+
+
+
+
+## Funcionalidade: Retorna a tela anterior
+
+> ### Contexto:
+> * Dado que o usuário está visualizando uma tela com o botão de retorno
+
+
+### Cenário: usuário quer retornar a pagina anterior
+* Quando o usuário clica no ícone de voltar
+* Então retorna a tela que estava visualizando anteriormente
+
+
+
+
+
+
+## Funcionalidade: Logout
+
+> ### Contexto:
+> * Dado que o usuário logado visualizando uma tela com o botão de logout
+
+
+### Cenário: Usuário quer encerrar a sessão de sua conta
+* Quando o usuário clica no ícone de logout
+* Então ele é desconectado da conta
