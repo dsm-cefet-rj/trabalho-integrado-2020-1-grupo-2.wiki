@@ -17,6 +17,9 @@
 - [Não Funcionais](#não-funcionais)
 - [Casos de Uso](#casos-de-uso)
 
+> Casos de Teste de Aceitação separados por Tela e Feature: https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/tree/main/frontend/cypress/integration
+
+
 # Telas
 
 ## Tela 01 - Home
