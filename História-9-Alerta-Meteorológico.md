@@ -8,4 +8,4 @@ Telas:
 * [Tela 06 - Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-06---dashboard)
 
 Testes de aceitação:
-* [Cenário: Usuário cadastrado recebe alerta meteorológico](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Especifica%C3%A7%C3%A3o-dos-Testes-de-Aceita%C3%A7%C3%A3o#cen%C3%A1rio-usu%C3%A1rio-cadastrado-recebe-alerta-meteorol%C3%B3gico)
+* [FEature: Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/frontend/cypress/integration/dashboard_cidades.feature)
