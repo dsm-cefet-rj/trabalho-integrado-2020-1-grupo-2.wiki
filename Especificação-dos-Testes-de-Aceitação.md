@@ -241,3 +241,46 @@ E ele retorna a tela Inicial .
 * Então a nota não é salva e o sistema me notifica que a ação não foi concluída com sucesso.
 
 
+## [Tela de gerenciamento de Conta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-05---conta)
+
+#### Cenário: Usuário logado que entra com Nome válido
+* Dado que o usuário está na tela de Conta e entra com Nome válido, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta é atualizada com o Novo nome.
+
+#### Cenário: Usuário logado que entra com Nome inválido
+* Dado que o usuário está na tela de Conta e entra com Nome inválido, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta não é atualizada com o Novo nome.
+
+#### Cenário: Usuário logado que entra com Email válido
+* Dado que o usuário está na tela de Conta e entra com Email válido, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta é atualizada com o Novo nome.
+
+#### Cenário: Usuário logado que entra com Email inválido
+* Dado que o usuário está na tela de Conta e entra com Email inválido, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta não é atualizada com o Novo nome.
+
+#### Cenário: Usuário logado que entra com Senha e Confirmar senha iguais e válidos e Senha antiga correta
+* Dado que o usuário está na tela de Conta e entra com os valores válidos, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta é atualizada com a Nova senha.
+
+#### Cenário: Usuário logado que entra com Senha e Confirmar senha diferentes ou inválidos
+* Dado que o usuário está na tela de Conta e entra com valores de nova senha inválidos, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta não é atualizada com a Nova senha.
+
+#### Cenário: Usuário logado que entra com Senha antiga incorreta
+* Dado que o usuário está na tela de Conta e entra com valor de senha antiga incorreta, 
+* Quando ele clica no botão "Salvar Mudanças", 
+* Então a conta não é atualizada com a Nova senha.
+
+#### Cenário: Usuário logado que quer deletar conta
+* Dado que o usuário está na tela de Conta e quer deletar sua conta, 
+* Quando ele clica no botão "Deletar Conta", 
+* Então recebe alerta
+  * Se o usuário confirmar, a conta será deletada
+  * Se cancelar, a operação de deletar a conta será cancelada
