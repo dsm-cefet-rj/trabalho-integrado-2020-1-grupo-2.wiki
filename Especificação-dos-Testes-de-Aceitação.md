@@ -221,7 +221,10 @@
 * Então carrega a página de notas. 
 
 ## [Tela de Notas da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-09---notascidade)
-
+#### Cenário: Usuário com cadastro quer criar uma nota 
+* Dado que o usuário está na página de notas, 
+* Quando ele clica no botão "Criar Nova nota", 
+* Então é redirecionado para página de criação de notas.
 
 ## [Tela de Editar Nota da cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-10---notacidade)
 #### Cenário: Editar nota sobre uma cidade 
