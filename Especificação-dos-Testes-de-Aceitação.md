@@ -6,7 +6,7 @@
 * Ricardo Buçard de Castro
 
 > #### Situação:
-> Os testes descritos nesse documento foram roteirizados em cima das telas do protótipo v2, visto que todos os documentos foram apontados pelo time como desatualizados. Também não há histórias de usuário descritas e fornecidas pelo time até o momento de entrega desse documento.
+> A documentação foi atualizada conforme pedido pelo professor Diogo, incluindo as melhorias e especificações modificadas no projeto e editadas pelos outros times do projeto. Todos os casos estão organizados em arquivos .feature no projeto. Alguns detalhes ainda não foram resolvidos e portanto tiveram o nível de detalhamento da descrição dos testes muito limitada.
 
 ***
 
