@@ -12,4 +12,4 @@ Telas:
 * [Tela 10 - NotaCidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-10---notacidade)
 
 Testes de aceitação:
-* []()
+* [Feature: Logout](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/frontend/cypress/integration/logout.feature)
