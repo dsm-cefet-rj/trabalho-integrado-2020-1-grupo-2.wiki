@@ -106,19 +106,16 @@
 ## [Tela Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-06---dashboard)
 
 #### Cenário: Usuário convidado na tela Dashboard retorna a tela Inicial 
-* Dado que o usuário está logado 
-E na tela de Dashboard, 
+* Dado que o usuário está logadoe na tela de Dashboard, 
 * Quando ele aperta clica no ícone de voltar “🔙”, 
-Ele retorna a tela Inicial. 
+* Então ele retorna a tela Inicial. 
 
  
 
 #### Cenário: Usuário logado na tela Dashboard retorna a tela Inicial 
-* Dado que o usuário está logado 
-E na tela de Dashboard, 
+* Dado que o usuário está logado e na tela de Dashboard, 
 * Quando ele aperta clica no ícone de voltar “🔙” 
-Ele sua conta é desconectada, 
-E ele retorna a tela Inicial .
+* Então sua conta é desconectada, e ele retorna a tela Inicial .
 
  
 
