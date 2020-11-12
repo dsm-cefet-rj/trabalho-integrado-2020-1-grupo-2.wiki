@@ -2,7 +2,7 @@
 
 **Gostaria de** poder criar uma nova conta
 
-**De forma que** eu consiga criar uma conta que seja só minha
+**De forma que** eu possa ter minhas informações privadas e vinculadas a mim
 
 **Telas:**
 * [Tela 02 - CriarNovaConta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-02---criarnovaconta) * [Tela 03 - CriarNovaContaSucesso](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Prot%C3%B3tipo#tela-03---criarnovacontasucesso)
