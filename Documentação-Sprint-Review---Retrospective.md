@@ -20,5 +20,4 @@
 2. Login do usuário
 3. Visualização da informação do usuário
 
-### Problemas ocorridos durante a sprint:
 
