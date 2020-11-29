@@ -20,4 +20,4 @@
 2. Login do usuário
 3. Visualização da informação do usuário
 
-* No meu teste o "carregando cidade" só apareceu por menos de um segundo e logo depois apareceram as cidades.
+*No meu teste o "carregando cidade" só apareceu por menos de um segundo e logo depois apareceram as cidades.
