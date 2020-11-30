@@ -43,7 +43,7 @@
 ### Sugestões de Melhoria:
 1. Mais tempo para sprint
 2. Mais comunicação durante a sprint entre todos os grupos
-3. Entregas mais "quebradas"
+3. Entregas mais "quebradas" do time de desenvolvimento
 
 
 
