@@ -4,7 +4,7 @@ Segue abaixo o relatório de horas gastas por aluno, o relatório foi dividido p
 
 **Allan Jose**: Definir os perfis de acesso e variações nos protótipos [2h], Definir o domínio dos campos[1h], Configurar Ambiente [2h].
 
-Horas totais gastas: 5horas
+Horas totais gastas: 5horas.
 
 **Bernado Simões**: Não participava do grupo ainda.
 
