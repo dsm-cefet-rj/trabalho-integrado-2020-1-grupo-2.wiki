@@ -26,3 +26,7 @@
 * [História 12 Visualizar container de cidades no Dashboard](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Hist%C3%B3ria-12-Visualizar-container-de-cidades-no-Dashboard)
 * [História 13 Acessar Pagina de uma Cidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Hist%C3%B3ria-13-Acessar-Pagina-de-uma-Cidade)
 * [História 14 Adicionar Notas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Hist%C3%B3ria-14-Adicionar-Notas)
+
+**Documentação**
+
+* [Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Burndown)
