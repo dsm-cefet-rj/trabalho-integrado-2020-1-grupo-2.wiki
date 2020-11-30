@@ -1,8 +1,8 @@
 # Gráficos de Burndown
 
 ## Sprint 2
-![BurnDown sem testes](https://user-images.githubusercontent.com/73723830/100670247-5e1e5580-333d-11eb-88f9-39c8633a71fe.png)
-![BurnDown considerando testes](https://user-images.githubusercontent.com/73723830/100670250-5f4f8280-333d-11eb-91f3-f7616b68373b.png)
+![BurnDown sem testes](https://user-images.githubusercontent.com/73723830/100670494-b3f2fd80-333d-11eb-8560-02a151b41636.png)
+![BurnDown considerando testes](https://user-images.githubusercontent.com/73723830/100670495-b48b9400-333d-11eb-9395-7438699ac0af.png)
 
 |                                 Tarefa                                |         Time         | Horas | Concluído? | Data de Conclusão Gerência | Data de Conclusão PSW | Data de Conclusão Testes |
 |:---------------------------------------------------------------------:|:--------------------:|:-----:|:----------:|:--------------------------:|:---------------------:|:------------------------:|
