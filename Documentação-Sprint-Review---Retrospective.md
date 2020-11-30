@@ -6,7 +6,7 @@
 4. Exibição da tela de detalhes da cidade
 5. Adição de cidades
 
-### Funcionalidades dessa sprint entregues mas que possuem pendências de testes:
+### Funcionalidades dessa sprint entregues mas que foram reprovadas no teste:
 1. Deletar nota de cidade (não mostra caixa de diálogo para o usuário cancelar a ação)
 2. Edição de nota de cidade (permite adicionar notas maiores que 2048 caractéres)
 3. Busca de cidade (não impede a inserção de caracteres inválidos)
