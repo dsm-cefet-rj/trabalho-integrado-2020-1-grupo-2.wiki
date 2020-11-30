@@ -73,6 +73,7 @@ Horas totais gastas: 4,5horas.
 Horas totais gastas: 9 horas.
 
 **Ricardo Buçard**: Planejamento da Sprint 2 [ 2h ], Projeto de casos de teste de defeito [7h], Estudar Jest [7h].
+
 Horas totais gastas: 16 horas.
 
 **Rodrigo Moreira**: Planejamento da Sprint 2 [ 2h ], Elaborar relatório de horas/atividades por aluno [1h].
