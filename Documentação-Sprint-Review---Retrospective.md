@@ -12,9 +12,6 @@
 3. Busca de cidade (não impede a inserção de caracteres inválidos)
 4. Adição de cidades (após adição da cidade, quando a aplicação retorna para a tela de listagem sem listar nenhuma cidade aparece só "carregando cidades)*
 
-### Funcionalidades dessa sprint que não foram entregues (serão implementadas nas próximas sprints também):
-1. Estilização CSS de todas as páginas
-
 ### Funcionalidades a serem implementadas nas próximas sprints:
 1. Cadastro de usuário
 2. Login do usuário
