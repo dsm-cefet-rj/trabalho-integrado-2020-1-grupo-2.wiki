@@ -38,7 +38,7 @@
 5. Não houveram desentendimentos entre e intra equipes
 
 ### Sugestões de Melhoria:
-1. Mais tempo para sprint
+1. Melhor gerenciamento de tempo durante a sprint
 2. Mais comunicação durante a sprint entre todos os grupos
 3. Entregas mais "quebradas" do time de desenvolvimento
 
