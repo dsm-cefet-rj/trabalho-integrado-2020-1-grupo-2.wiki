@@ -45,15 +45,19 @@ Horas totais gastas:2 horas.
 # Sprint 2:
 
 **Allan Jose**: Planejamento da Sprint 2 [ 2h ].
+
 Horas totais gastas: 2horas.
 
 **Bernado Simões**: Planejamento da Sprint 2 [ 2h ], Realizar e Documentar a Sprint Retrospective [2h], Realizar e Documentar a Sprint Review [2h].
+
 Horas totais gastas: 6 horas.
 
 **Cassio Fernando**: Planejamento da Sprint 2 [ 2h ], Backend da Tela de Busca de cidade (AdicionarCidade) [3h], Card de informações das cidades [2h], Tela de detalhes de cidade (TelaDetalhes) com o botão de notas [3h], Adição de Componente com todas as notas na Tela 09 (NotasCidade) [3h], Adicionar nova nota (NotasCidade) [2h], Salvar nota (NotaCidade) [1h], Excluir todas as cidades (Dashboard) [2h], Salvar cidades (Dashboard) [2h], Adição de cidade (Dashboard) [2h], Frontend da Tela de Busca de cidade (AdicionarCidade) [2h], Deletar nota (NotaCidade) [2h], Edição de nota (NotaCidade) [4h].
+
 Horas totais gastas: 30 horas.
 
 **Gabriel de Lima de Souza**: Planejamento da Sprint 2 [ 2h ], Projeto de casos de teste de defeito [7h], Estudar Jest [7h].
+
 Horas totais gastas: 16 horas.
 
 **Jean Pierre**: Planejamento da Sprint 2 [ 2h ], Criação dos cards no Kanban do Github [1,5h], Criação do Burndown chart [1h].
