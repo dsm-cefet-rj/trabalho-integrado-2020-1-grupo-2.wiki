@@ -44,7 +44,7 @@ Horas totais gastas:2 horas.
 
 # Sprint 2:
 
-## Allan Jose: Planejamento da Sprint 2 [ 2h ].
+**Allan Jose**: Planejamento da Sprint 2 [ 2h ].
 Horas totais gastas: 2horas.
 
 **Bernado Simões**: Planejamento da Sprint 2 [ 2h ], Realizar e Documentar a Sprint Retrospective [2h], Realizar e Documentar a Sprint Review [2h].
