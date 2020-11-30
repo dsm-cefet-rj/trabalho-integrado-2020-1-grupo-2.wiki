@@ -1,4 +1,4 @@
-# Sprint 2 (17/11/2020 - 26/11/2020):
+# Sprint 2:
 ### Funcionalidades dessa sprint entregues:
 1. Excluir todas as cidades
 2. Adição de uma nova nota para cidade
