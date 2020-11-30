@@ -26,9 +26,8 @@
 1. O time de desenvolvimento teve problemas na compreensão da tecnologia (mais especificamente REACT e REDUX)
 2. Todos os times concordam que o tempo para a sprint foi insuficiente
 3. Houve certa confusão sobre as demandas do Product Owner para essa entrega por parte de todos
-4. Não houve tanta comunicação entre o grupo de gerentes quanto provavelmente deveria ter
-5. A equipe de desenvolvimento não conseguiu corrigir as entregas reprovadas por teste antes do fim da sprint
-6. As entregas feitas para teste foram muito em cima da hora no final da sprint causando o problema acima
+4. A equipe de desenvolvimento não conseguiu corrigir as entregas reprovadas por teste antes do fim da sprint
+5. As entregas feitas para teste foram muito em cima da hora no final da sprint causando o problema acima
 
 ### Pontos positivos:
 1. A equipe de desenvolvimento conseguiu entregar todas funcionalidades para teste
