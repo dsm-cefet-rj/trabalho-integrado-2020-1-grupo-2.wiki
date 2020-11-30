@@ -1,0 +1,77 @@
+Segue abaixo o relatório de horas gastas por aluno, o relatório foi dividido por sprint e o que cada aluno participou do projeto.
+
+# Sprint 1:
+
+**Allan Jose**: Definir os perfis de acesso e variações nos protótipos [2h], Definir o domínio dos campos[1h], Configurar Ambiente [2h].
+
+Horas totais gastas: 5horas
+
+**Bernado Simões**: Não participava do grupo ainda.
+
+**Cassio Fernando**: Definir os perfis de acesso e variações nos protótipos [2h], Definir o domínio dos campos[1], Configurar Ambiente [2h], Revisar documentação de requisitos e casos de uso [16h].
+
+Horas totais gastas:  21 horas.
+
+**Gabriel de Lima de Souza**: Estudar a linguagem Gherkin [2h], Atualizar documento de especificação [2h],  Revisar modificações de PSW [2h],  Passar os casos de teste para a linguagem Gherkin[6h] , Definir o domínio dos campos[1], Passar "Especificação dos testes de aceitação" para "Casos de teste de aceitação" [3h]. 
+
+Horas totais gastas: 16horas.
+
+**Jean Pierre**: ajustes da etapa[4h], organizar reunião de alinhamento[2h], quebrar as atividades em tarefas[8h], criação kanban[8h].
+
+Horas totais gastas: 22 horas.
+
+**Jorge Gabriel**: ajustes da etapa[4h], organizar reunião de alinhamento[2h], quebrar as atividades em tarefas[8h], criação kanban[8h]. 
+
+Horas totais gastas: 22 horas.
+
+**Lucas Jorge**: Organizar reunião de alinhamento[2h].
+
+Horas totais gastas: 2 horas.
+
+**Pedro Alpis**: Alinhamento de Testes com histórias de usuários[2h], Estudar a linguagem Gherkin [2h], Atualizar documento de especificação [2h],  Revisar modificações de PSW [2h], Passar os casos de teste para a linguagem Gherkin[6h], Passar "Especificação dos testes de aceitação" para "Casos de teste de aceitação" [3h]. 
+
+Horas totais gastas: 17 horas.
+
+**Ricardo Buçard**: Estudar a linguagem Gherkin [2h], Atualizar documento de especificação [2h],  Revisar modificações de PSW [2h], Passar os casos de teste para a linguagem Gherkin[6h], Definir os perfis de acesso e variações nos protótipos [2h], Passar "Especificação dos testes de aceitação" para "Casos de teste de aceitação" [3h]. 
+
+Horas totais gastas: 17horas.
+
+**Rodrigo Moreira**: Organizar reunião de alinhamento[2h].
+
+Horas totais gastas:2 horas.
+
+
+
+# Sprint 2:
+
+## Allan Jose: Planejamento da Sprint 2 [ 2h ].
+Horas totais gastas: 2horas.
+
+**Bernado Simões**: Planejamento da Sprint 2 [ 2h ], Realizar e Documentar a Sprint Retrospective [2h], Realizar e Documentar a Sprint Review [2h].
+Horas totais gastas: 6 horas.
+
+**Cassio Fernando**: Planejamento da Sprint 2 [ 2h ], Backend da Tela de Busca de cidade (AdicionarCidade) [3h], Card de informações das cidades [2h], Tela de detalhes de cidade (TelaDetalhes) com o botão de notas [3h], Adição de Componente com todas as notas na Tela 09 (NotasCidade) [3h], Adicionar nova nota (NotasCidade) [2h], Salvar nota (NotaCidade) [1h], Excluir todas as cidades (Dashboard) [2h], Salvar cidades (Dashboard) [2h], Adição de cidade (Dashboard) [2h], Frontend da Tela de Busca de cidade (AdicionarCidade) [2h], Deletar nota (NotaCidade) [2h], Edição de nota (NotaCidade) [4h].
+Horas totais gastas: 30 horas.
+
+**Gabriel de Lima de Souza**: Planejamento da Sprint 2 [ 2h ], Projeto de casos de teste de defeito [7h], Estudar Jest [7h].
+Horas totais gastas: 16 horas.
+
+**Jean Pierre**: Planejamento da Sprint 2 [ 2h ], Criação dos cards no Kanban do Github [1,5h], Criação do Burndown chart [1h].
+
+Horas totais gastas: 4,5 horas.
+
+**Jorge Gabriel**: Planejamento da Sprint 2 [ 2h ], Criação dos cards no Kanban do Github [1,5 h], Criação do Burndown chart [1h].
+
+Horas totais gastas: 4,5horas.
+
+**Pedro Alpis**: Planejamento da Sprint 2 [ 2h ], Realizar medição de cobertura dos testes de aceitação [7h].
+
+Horas totais gastas: 9 horas.
+
+**Ricardo Buçard**: Planejamento da Sprint 2 [ 2h ], Projeto de casos de teste de defeito [7h], Estudar Jest [7h].
+Horas totais gastas: 16 horas.
+
+**Rodrigo Moreira**: Planejamento da Sprint 2 [ 2h ], Elaborar relatório de horas/atividades por aluno [1h].
+
+Horas totais gastas: 3 horas.
+
