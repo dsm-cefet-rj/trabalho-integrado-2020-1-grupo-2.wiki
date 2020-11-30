@@ -30,3 +30,4 @@
 **Documentação**
 
 * [Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Burndown)
+* [Relatório de horas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Relat%C3%B3rio-de-horas-atividades-por-aluno)
