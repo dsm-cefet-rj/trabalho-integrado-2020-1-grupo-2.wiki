@@ -11,7 +11,7 @@
 * [Cronograma de Marcos, Critérios de Aceitação e Término do Projeto](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Cronograma-de-Marcos,-Crit%C3%A9rios-de-Aceita%C3%A7%C3%A3o-e-T%C3%A9rmino-do-Projeto)
 
 **Documento de Arquitetura**
-* (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Arquitetura-do-Projeto)
+* [Arquitetura](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Arquitetura-do-Projeto)
 
 **Histórias**
 
