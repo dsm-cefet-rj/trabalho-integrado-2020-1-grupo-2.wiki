@@ -5,13 +5,13 @@
 Identificamos a seguinte estrutura, e concluímos que ela está adequada para ser arquitetura "to-be": <br>
 ![Diagrama_ToBe_And_Asis](https://drive.google.com/drive/folders/1KGG8tVagovQETpwxDLFeRG9RXCZKztZs)
 <br>
-*Restrições do Sistema* :
-*Atributos de qualidade do software*:
-*Objetivos do negócio* : 
-## Padrões de Projeto a serem sugeridos : 
-*Adapter* - Muito utilizado quando há necessidade de uso de APIs
-*DAO* - Serve para implementar uma estrutura adequada para operações no banco de dados
-Serão recomendadas as videoaulas para a equipe de PSW compreender melhor. 
+*Restrições do Sistema* : <br>
+*Atributos de qualidade do software*: <br>
+*Objetivos do negócio* : <br>
+## Padrões de Projeto a serem sugeridos : <br>
+*Adapter* - Muito utilizado quando há necessidade de uso de APIs <br>
+*DAO* - Serve para implementar uma estrutura adequada para operações no banco de dados <br>
+Serão recomendadas as videoaulas para a equipe de PSW compreender melhor. <br>
 
 ### Críticas e recomendações
 - Cada componente tá sendo nomeado como "index.js". Isso é estranho. Pode nomear o Js com o nome devido "nome_do_arquivo_Componente"
