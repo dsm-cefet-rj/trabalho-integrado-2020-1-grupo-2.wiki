@@ -28,3 +28,6 @@
 |                     Deletar nota (NotaCidade) [2h]                    |          PSW         |   2   |     não    |             NA             |           -           |             -            |
 |       Frontend da Tela de Busca de cidade (AdicionarCidade) [2h]      |          PSW         |   2   |     não    |             NA             |           -           |             -            |
 |                           Estudar Jest [7h]                           |        Testes        |   7   |     não    |             NA             |           NA          |             -            |
+
+
+## Sprint 3
