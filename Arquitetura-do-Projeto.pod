@@ -13,8 +13,8 @@ Além disso, podemos observar também uma sub-arquitetura no padrão MVC estrutu
 ![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral.jpeg)
 <br>    
 
-|Elemento                | Responsabilidade                                               |
-------------------------------------------------------------------------------------------
+|Elemento| Responsabilidade|
+|----|----|
 |front-end/cypress       | Testes do sistema                                              |
 |front-end/src           | Interface com o usuário                                        |
 |front-end/src/pages     | Renderizar as telas da aplicação                               |
