@@ -25,7 +25,7 @@ Além disso, podemos observar também uma sub-arquitetura no padrão MVC estrutu
 |back-end/src/views      | Estrutura de renderização das classes                          |
 |back-end/src/middlewares| Não lembro                                                     |
 
-[Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia.jpg)
+![Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia.jpg)
 
 *Restrições do Sistema* : <br>
 *Atributos de qualidade do software*: <br>
