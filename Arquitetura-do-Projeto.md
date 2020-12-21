@@ -3,7 +3,7 @@
 ## Diagramas
 ## Arquitetura "as-is" (Atual)
 Identificamos a seguinte estrutura, e concluímos que ela está adequada para ser arquitetura "to-be", pois pudemos identificar uma certa divisão entre o front e o back end, e pudemos ver, ainda, que o backend possui internamente , de certa forma,um MVC, podendo este sistema adotar um padrão MVC² <br>
-![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaArquiteturaClimaApp.PNG)
+![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/Diagrama%20de%20Classes%20-%20Arq%20e%20Padr%C3%B5es.pdf)
 <br>
 *Restrições do Sistema* : <br>
 *Atributos de qualidade do software*: <br>
