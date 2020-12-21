@@ -13,6 +13,8 @@ Além disso, podemos observar também uma sub-arquitetura no padrão MVC estrutu
 ![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral.jpeg)
 <br>    
 
+A descrição das responsabilidades dos módulos está descrita na tabela abaixo.
+
 |Elemento| Responsabilidade|
 |----|----|
 |front-end/cypress       | Testes do sistema                                              |
@@ -23,7 +25,7 @@ Além disso, podemos observar também uma sub-arquitetura no padrão MVC estrutu
 |back-end/src/controllers| Mediação entre o input do usuário e as regras do sistema       |
 |back-end/src/models     | Modelagem dos dados                                            |
 |back-end/src/views      | Estrutura de renderização das classes                          |
-|back-end/src/middlewares| Não lembro                                                     |
+|back-end/src/middlewares| Elementos intermediários do sistema                                                     |
 
 ![Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia.jpg)
 
