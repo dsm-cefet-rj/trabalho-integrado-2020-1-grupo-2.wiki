@@ -2,8 +2,13 @@
 ### Este documento tem por objetivo documentar a arquitetura atual do projeto, a fim de identificar erros de design e de projeto, melhorar a manutenibilidade do projeto e reduzir custos. Com base na análise da estrutura atual, iremos sugerir uma arquitetura adequada, com as representações das diversas visões acerca do projeto.
 ## Diagramas
 ## Arquitetura "as-is" (Atual)
-Identificamos a seguinte estrutura, e concluímos que ela está adequada para ser arquitetura "to-be", pois pudemos identificar uma certa divisão entre o front e o back end, e pudemos ver, ainda, que o backend possui internamente , de certa forma,um MVC, podendo este sistema adotar um padrão MVC² <br>
-![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/WhatsApp%20Image%202020-12-20%20at%2023.39.47.jpeg)
+O projeto apresenta uma estrutura geral seguindo o padrão arquitetural de camadas, onde cada uma dessas camadas possui um papel diferente no funcionamento do sistema. Essas camadas são:
+* Front-end - Responsável pela interface com o usuário
+* Back-end - Responsável pelas operações do sistema
+* Banco de Dados - Responsável pelo armazenamento de informações dentro do sistema
+
+Além disso, podemos observar também uma sub-arquitetura no padrão MVC estruturando a camada de back-end. Nesse modelo arquitetural há uma divisão entre 3 camadas - modelo, visão e controle.<br>
+![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral.jpeg)
 <br>
 *Restrições do Sistema* : <br>
 *Atributos de qualidade do software*: <br>
