@@ -13,6 +13,18 @@ Além disso, podemos observar também uma sub-arquitetura no padrão MVC estrutu
 ![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral.jpeg)
 <br>    
 
+|Elemento| Responsabilidade|
+|----|----|
+|front-end/cypress       | Testes do sistema                                              |
+|front-end/src           | Interface com o usuário                                        |
+|front-end/src/pages     | Renderizar as telas da aplicação                               |
+|front-end/src/services  | API que relata a previsão do tempo para as cidades selecionadas|
+|front-end/src/components| Testes unitários dos elementos na pasta front-end/src          |
+|back-end/src/controllers| Mediação entre o input do usuário e as regras do sistema       |
+|back-end/src/models     | Modelagem dos dados                                            |
+|back-end/src/views      | Estrutura de renderização das classes                          |
+|back-end/src/middlewares| Não lembro                                                     |
+
 
 
 *Restrições do Sistema* : <br>
