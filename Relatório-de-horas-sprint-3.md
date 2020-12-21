@@ -36,7 +36,7 @@ Horas gastas:7
 
 Horas estimadas: 9
 
-Horas gastas:3
+Horas gastas:6
 
 
 * **Leandro Zirondi**: Report de valor agregado [4h], Confecção da Sprint 3 completa [4h]
