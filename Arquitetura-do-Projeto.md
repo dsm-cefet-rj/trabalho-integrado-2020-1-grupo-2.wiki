@@ -27,6 +27,11 @@ A descrição das responsabilidades dos módulos está descrita na tabela abaixo
 |back-end/src/views      | Estrutura de renderização das classes                          |
 |back-end/src/middlewares| Elementos intermediários do sistema                                                     |
 
+
+**Análise de caso de uso - Adicionar cidade ao Dashboard**
+
+No diagrama de sequência abaixo, descrevemos o caso de uso no qual o usuário adiciona uma nova cidade ao dashboard. Esse diagrama visa mostrar as interações entre os componentes ao realizar uma das funcionalidades do programa.
+
 ![Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia.jpg)
 
 *Restrições do Sistema* : <br>
