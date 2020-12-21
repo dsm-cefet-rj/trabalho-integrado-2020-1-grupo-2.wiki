@@ -52,4 +52,5 @@ Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos 
 
 ### Sugestões de Padrões de Projeto: <br>
 *Adapter* - O projeto faz de uso de APIs, então sugerimos que a comunicação entre o sistema e estas seja feito usando adapters
+
 *DAO* - Sugerimos que operações envolvendo o banco de dados sejam implementadas usando DAOs, que é padrão para aplicações que utilizem persistência de dados
