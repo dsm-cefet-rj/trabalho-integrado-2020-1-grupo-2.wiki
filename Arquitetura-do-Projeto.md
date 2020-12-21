@@ -43,12 +43,12 @@ No diagrama de sequência abaixo, descrevemos o caso de uso no qual o usuário a
 
 Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos alterações nessa parte.
 
-### Críticas
+# Críticas
 
 - Na parte de Components, cada componente possui um arquivo nomeado "index.js". Isso gera confusão para os engenheiros e desenvolvedores que precisem trabalhar com o código-fonte, além de dificultar a manutenção do software. Sugerimos renomear esses arquivos .js com "componente_index"
 
 - Os arquivos que forem serviços, no caminho /front-end/src/services,devem ser renomeados como "nome_do_arquivo_service", para maior legibilidade do código e maior clareza para manutenções futuras
 
-## Sugestões de Padrões de Projeto: <br>
+# Sugestões de Padrões de Projeto: <br>
 *Adapter* - O projeto faz de uso de APIs, então sugerimos que a comunicação entre o sistema e estas seja feito usando adapters
 *DAO* - Sugerimos que operações envolvendo o banco de dados sejam implementadas usando DAOs, que é padrão para aplicações que utilizem persistência de dados
