@@ -35,4 +35,4 @@
 * [Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Burndown)
 * [Relatório de horas](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Relat%C3%B3rio-de-horas-atividades-por-aluno)
 * [Sprint Review e Retrospective](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Documenta%C3%A7%C3%A3o-Sprint-Review---Retrospective)
-* [Report de Valor Agregado] (https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Report-de-Valor-Agregado)
+* [Report de Valor Agregado](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Report-de-Valor-Agregado)
