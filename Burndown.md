@@ -31,3 +31,5 @@
 
 
 ## Sprint 3
+
+![Burndown Chart](/docs/Sprint3/Burndown_Chart.jpg)
