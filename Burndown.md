@@ -32,4 +32,4 @@
 
 ## Sprint 3
 
-![Burndown Chart](/docs/Sprint3/Burndown_Chart.jpg)
+![Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/Spirnt3/Burndown_Chart.jpg)
