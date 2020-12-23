@@ -13,6 +13,9 @@
 **Documento de Arquitetura**
 * [Arquitetura](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Arquitetura-do-Projeto)
 
+**Status Report**
+*[Status Report - 22/12/2020](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Status-Report---22-12-220)
+
 **Histórias**
 
 * [História 1 Acessar Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Hist%C3%B3ria-1-Acessar-Sistema)
