@@ -21,8 +21,11 @@ A partir dessas heurísticas foram escritos roteiros para testes com alguns usu�
 > 2. Pedir para executar ações possíveis naquela tela.
 > > 1. Caso ele não consiga realizar a ação sozinho, explicar a feature relacionada a ação.
 > > 2. Caso ele ainda não consiga realizar a ação sozinho, explicar o passo-a-passo até que ele consiga "caminhar sozinho"
-> 3. Quando o usuário concluir a ação pedida perguntar se ele prefere realizar aquela mesma ação de alguma outra forma.
-> 4. Repetir o processo para cada tela.
+> > 3. Repetir o processo até o usuário concluir a ação pedida.
+> 3. Perugntar qual a parte mais confusa da feature.
+> 4. Perguntar como ele usaria aquela feature no dia a dia.
+> 5. Perguntar o que o usuário mudaria naquela feature.
+> 6. Repetir o processo para cada tela.
 
 ### Fluxos para testes
 1. Tela inicial
@@ -32,3 +35,7 @@ A partir dessas heurísticas foram escritos roteiros para testes com alguns usu�
 5. Adição de notas
 6. Edição de notas
 7. Remoção de Notas
+
+Serão feitas 2 sessões de testes. Uma sessão será feita com uma família presencialmente. Outra sessão será feita remotamente com 3 alunos do curso de BCC do CEFET/RJ devido o cenário de isolamento social no cenário de pandemia que vivenciamos.
+
+Esse roteiro de testes foi escrito baseado nos artigos [Checklist for Planning Usability Studies](https://www.nngroup.com/articles/usability-test-checklist/) e [Open-Ended vs. Closed-Ended Questions in User Research](https://www.nngroup.com/articles/open-ended-questions/)
