@@ -1,6 +1,8 @@
 # Propostas de melhoria de Performance
 
-O relatório do Lighouse indicou um intervalo de 93-94 de 100 pontos possíveis, o que demonstra que a aplicação tem uma performance bem aceitável. Ainda assim, identificamos abaixo possíveis ajustes que irão melhorar a performance
+**[Evidências](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/tree/main/docs/Lighthouse)**
+
+O relatório do Lighouse indicou um intervalo de 93-94 de 100 pontos possíveis, o que demonstra que a aplicação tem uma performance bem aceitável. Ainda assim, identificamos abaixo possíveis ajustes que irão melhorar a performance.
 
 Com base nos resultados de performance obtidos utilizando o plugin lighthouse,
 foram separadas algumas sugestões de melhoria para aperfeiçoar a performance:
