@@ -19,8 +19,8 @@ A partir dessas heurísticas foram escritos roteiros para testes com alguns usu�
 ### Para cada tela exibida para os usuários os seguintes passos serão seguidos:
 > 1. Pedir para explicar o que ele espera que cada botão na tela faça.
 > 2. Pedir para executar ações possíveis naquela tela.
-> > 2.1. Caso ele não consiga realizar a ação sozinho, explicar a feature relacionada a ação.
-> > 2.2. Caso ele ainda não consiga realizar a ação sozinho, explicar o passo-a-passo até que ele consiga "caminhar sozinho"
+> > 1. Caso ele não consiga realizar a ação sozinho, explicar a feature relacionada a ação.
+> > 2. Caso ele ainda não consiga realizar a ação sozinho, explicar o passo-a-passo até que ele consiga "caminhar sozinho"
 > 3. Quando o usuário concluir a ação pedida perguntar se ele prefere realizar aquela mesma ação de alguma outra forma.
 > 4. Repetir o processo para cada tela.
 
