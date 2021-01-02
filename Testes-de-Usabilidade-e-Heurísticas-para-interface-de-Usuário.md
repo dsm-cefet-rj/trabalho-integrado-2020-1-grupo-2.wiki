@@ -9,3 +9,26 @@ Baseado no artigo ["10 Usability Heuristics for User Interface Design"](https://
 
 
 A partir dessas heurísticas foram escritos roteiros para testes com alguns usuários de diferentes faixa-etárias para testarmos nossa aplicação. Durante esses testes será verificado quais propostas são válidas e novas propostas também podem ser apresentadas. Também podemos identificar se algumas propostas na verdade são necessidades a para esses usuários.
+
+
+***
+
+
+## Roteiro para testes
+
+### Para cada tela exibida para os usuários os seguintes passos serão seguidos:
+> 1. Pedir para explicar o que ele espera que cada botão na tela faça.
+> 2. Pedir para executar ações possíveis naquela tela.
+> > 2.1. Caso ele não consiga realizar a ação sozinho, explicar a feature relacionada a ação.
+> > 2.2. Caso ele ainda não consiga realizar a ação sozinho, explicar o passo-a-passo até que ele consiga "caminhar sozinho"
+> 3. Quando o usuário concluir a ação pedida perguntar se ele prefere realizar aquela mesma ação de alguma outra forma.
+> 4. Repetir o processo para cada tela.
+
+### Fluxos para testes
+1. Tela inicial
+2. Login
+3. Dashboard
+4. Adição de Cidades
+5. Adição de notas
+6. Edição de notas
+7. Remoção de Notas
