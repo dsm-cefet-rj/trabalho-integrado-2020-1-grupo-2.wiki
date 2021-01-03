@@ -54,6 +54,11 @@ Este item está relacionado com a otimização de processamento. Basicamente con
 Um sistema que possua diversas operações simultâneas é suscetível a gargalos. Gargalos nas operações causam problemas de desempenho, desperdício de recursos, e reduzem o desempenho do sistema, e pode afetar até sua disponibilidade. <br>
 Então se atentem ao uso adequado da infraestrutura do sistema, tais como servidores, bancos de dados. Aplicações grandes geralmente utilizam mais de um servidor, para garantir alta disponibilidade por exemplo. Para isso, o livro recomenda que possam ser adotadas técnicas de duplicação de elementos do sistema, tais como softwares, dados e hardware. Atentem-se também para questões de concorrência. A aplicação em produção deverá ser acessada por muitos usuários, senão milhões. Então, é importante provisionar uma quantidade de servidores adequada que suporte as requisições e possam responder em menor tempo possível. <br>
 
+### Redução de gargalos no banco de dados <br>
+Como dito no item de atividades na tabela, é muito importante que, com o avanço do sistema, possa haver um DBA atuando no projeto, para cuidar do desempenho do banco de dados, pois este está muito suscetível a gargalos uma vez que possa haver necessidade de uso de transações e de consultas SQL mais complexas. Atentem-se a entidades de bancos de dados que recebem atualizações frequentes. A equipe de psw/futuro dba poderia usar ferramentas de indicativos de desempenho do banco de dados, para medir os gargalos e detectar pontos que necessitem de tratamento adequado.
+
+
+
 
 
 
