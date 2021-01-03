@@ -11,7 +11,7 @@ O projeto apresenta uma estrutura geral seguindo o padrão arquitetural de camad
 Além disso, podemos observar também uma sub-arquitetura no padrão MVC estruturando a camada de back-end. Nesse modelo arquitetural há uma divisão entre 3 camadas - modelo, visão e controle.<br>
 
 
-![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral.jpeg)
+![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral2.png)
 <br>    
 
 A descrição das responsabilidades dos módulos está descrita na tabela abaixo.
@@ -39,7 +39,7 @@ Testes unitários dos elementos na pasta front-end/src          |
 
 No diagrama de sequência abaixo, descrevemos o caso de uso no qual o usuário adiciona uma nova cidade ao dashboard. Esse diagrama visa mostrar as interações entre os componentes ao realizar uma das funcionalidades do programa.
 
-![Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia.jpg)
+![Diagrama de Sequencia](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaSequencia2.png)
 
 
 
