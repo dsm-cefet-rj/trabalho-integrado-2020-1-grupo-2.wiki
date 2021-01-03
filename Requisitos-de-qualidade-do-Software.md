@@ -14,6 +14,10 @@ A perspectiva de performance tem como objetivo definir táticas que apoiem a mel
 | **Principais Preocupações** | Tempo de Resposta, taxa de transferência, escalabilidade, previsibilidade e recursos de hardware. |
 |**Atividades Feitas**| Testes de Performance, documentação dos requisitos de Performance |
 |**Atividades a serem feitas** |Identificar componentes, dependências ou trechos de código que processam alguma informação, ou até mesmo estruturas de dados que estejam afetando o melhor desempenho da aaplicação. É válido que haja um DBA(Database Administrator) para cuidar do desempenho do banco de dados, pois as consultas podem se tornar mais complexas a medida que o software avança. |
-| Aplicabilidade  | Content Cell  |
 |Taticas Arquiteturais | O ponto central desta sprint para a arquitetura. Algumas dicas: Procure utilizar versões minificadas de arquivos de dependencias JavaScript, se possível; Eliminar arquivos/ módulos de dependências que não são utilizados; Manter as dependências atualizadas; Procurem empregar Técnicas de Código limpo a fim de melhorar o desempenho do processamento de informações.
+|**Armadilhas**| Desconsiderar uso da rede na aplicação, Metas de desempenho e escalabilidades imprecisas, falta de cuidado com a manutenção do banco de dados, vide a recomendação de no futuro, com o aumento da complexidade da aplicação, haver um DBA.|
+<br>
+Tendo em vista estes atributos, podemos definir táticas arquiteturais adequadas que irão apoiar a equipe de desenvolvimento a realizar as manutenções devidas para que o software possa atender ao requisito de Performance.
+
+
 
