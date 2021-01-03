@@ -41,4 +41,5 @@
 * [Report de Valor Agregado](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Report-de-Valor-Agregado)
 
 **Performance**
-* [Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-usando-Lighthouse)
+* [Performance Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-usando-Lighthouse)
+* [Performance 1000/Collection] ()
