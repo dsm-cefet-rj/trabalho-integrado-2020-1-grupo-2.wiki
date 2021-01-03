@@ -17,13 +17,17 @@ A perspectiva de performance tem como objetivo definir táticas que apoiem a mel
 |Taticas Arquiteturais | O ponto central desta sprint para a arquitetura. Algumas dicas: Procure utilizar versões minificadas de arquivos de dependencias JavaScript, se possível; Eliminar arquivos/ módulos de dependências que não são utilizados; Manter as dependências atualizadas; Procurem empregar Técnicas de Código limpo a fim de melhorar o desempenho do processamento de informações.
 |**Armadilhas**| Desconsiderar uso da rede na aplicação, Metas de desempenho e escalabilidades imprecisas, falta de cuidado com a manutenção do banco de dados, vide a recomendação de no futuro, com o aumento da complexidade da aplicação, haver um DBA.|
 <br>
-Tendo em vista estes atributos, podemos definir táticas arquiteturais adequadas que irão apoiar a equipe de desenvolvimento a realizar as manutenções devidas para que o software possa atender ao requisito de Performance. <br>
+Tendo em vista estes atributos, podemos definir algumas táticas arquiteturais adequadas que irão apoiar a equipe de desenvolvimento a realizar as manutenções devidas para que o software possa atender ao requisito de Performance. <br>
 
 ### Otimizar processamento <br>
 Segundo uma heurística de software antiga, descrita no livro de Roziansky e Woods, os sistemas costumam gastar 80% do tempo executando 20% de código. Então, existem um conjunto de operações importantes que o sistema passa a maior parte do tempo executando. <br>
 Então uma recomendação é a equipe de desenvolvimento investir esforço na manutenção de 20% de código, que corresponda as funções mais essenciais do sistema. O livro mostra um cálculo: **custo total da operação = custo de invocação da operação × frequência de invocação da operação**. <br>
 Por exemplo, a equipe de desenvolvimento juntamente com os arquitetos poderiam definir maneiras de se monitorar a aplicação a fim de medir a frequência de chamadas a certas operações como o custo de uma única invocação multiplicado pelo numero de vezes em que ela é chamada, em uma unidade de tempo, que pode ser dias, ou horas... <br>
 Para isso, as equipes de PSW e Arquitetura poderiam ordenar as principais operações segundo uma prioridade e trabalhar em cima delas, levando em conta que, a melhoria em uma operação pode impactar negativamente em outra. Então, PSW deveria equilibrar isso. no geral, recomenda-se priorizar as operações que são chamadas com mais frequência. <br>
+
+### Estabelecer prioridade de processamento
+
+
 
 ### Redução de gargalos
 Um sistema que possua diversas operações simultâneas é suscetível a gargalos. Gargalos nas operações causam problemas de desempenho, desperdício de recursos, e reduzem o desempenho do sistema, e pode afetar até sua disponibilidade. <br>
