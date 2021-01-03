@@ -42,4 +42,4 @@
 
 **Performance**
 * [Performance Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-usando-Lighthouse)
-* [Performance 1000/Collection] ()
+* [Performance 1000/Collection](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-avaliada-com-o-estresse-do-sistema)
