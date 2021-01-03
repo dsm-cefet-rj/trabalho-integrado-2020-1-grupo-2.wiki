@@ -36,6 +36,27 @@ A partir dessas heurísticas foram escritos roteiros para testes com alguns usu�
 6. Edição de notas
 7. Remoção de Notas
 
-Serão feitas 2 sessões de testes. Uma sessão será feita com uma família presencialmente. Outra sessão será feita remotamente com 3 alunos do curso de BCC do CEFET/RJ devido o cenário de isolamento social no cenário de pandemia que vivenciamos.
+Foram feitas 3 sessões de testes presenciais e uma remota devido a condições impostas pela pandemia.
 
 Esse roteiro de testes foi escrito baseado nos artigos [Checklist for Planning Usability Studies](https://www.nngroup.com/articles/usability-test-checklist/) e [Open-Ended vs. Closed-Ended Questions in User Research](https://www.nngroup.com/articles/open-ended-questions/)
+
+
+
+### Personas participantes
+#### Persona A
+Características: Geração Baby boomer, sexo masculino, formação e experiência em Administração de Empresas, contato com tecnologias do mercado admnistrativo e para etretenimento.
+Resumo dos testes: Teve facilidade com a navegação 
+
+#### Persona: B
+Características: Geração X, sexo feminino, formação e experiência em Pedagogia, pouco contato com tecnologias além de redes sociais e ferramentas específicas de trabalho.
+Resumo dos testes: Teve bastante dificuldade com a navegação, não entendeu intuitivamente o significado dos botões, principalmente termos em inglês. Reclamou muito que a estética não estabelecida (falta de fontes e formatações) dificultaram a leitura, citando termos técnicos como negrito, cores e tamanho da fonte.
+
+#### Persona: C
+Características: Geração Z, sexo feminino, estudante e profissional da área de TI, contato com tecnologias contemporâneas diversas.
+Resumo dos testes: A disposição dos elementos dificultou encontrar funcionalidades básicas. Também reclamou de algumas escolhas estéticas de partes inacabadas da interface, porém agradou-se com o que estava pronto.
+
+#### Persona: D
+Características: Geração Z, sexo masculino, da área de TI, contato com tecnologias contemporâneas diversas.
+Resumo dos testes: Teve dificuldade com a navegação pois precisou "rolar a página" várias vezes. Também reclamou das ações necessitarem de muitos passos e da falta de atalhos. A disposição dos elementos na tela de Informações da Cidade dificultou muito sua leitura.
+
+Maiores detalhes importantes estão descritos nas respectivas issues.
