@@ -45,7 +45,7 @@ Esse roteiro de testes foi escrito baseado nos artigos [Checklist for Planning U
 ### Personas participantes
 #### Persona A
 Características: Geração Baby boomer, sexo masculino, formação e experiência em Administração de Empresas, contato com tecnologias do mercado admnistrativo e para etretenimento.
-Resumo dos testes: Teve facilidade com a navegação 
+Resumo dos testes: Teve facilidade com a navegação porém não compreendeu imediatamente algumas funcionalidades. Os termos em inglês e a falta de unidades de medida incomodaram. Ficou bastante decepcionado ao ver que comandos báscios como confirmar input com Enter não funcionavam.
 
 #### Persona: B
 Características: Geração X, sexo feminino, formação e experiência em Pedagogia, pouco contato com tecnologias além de redes sociais e ferramentas específicas de trabalho.
