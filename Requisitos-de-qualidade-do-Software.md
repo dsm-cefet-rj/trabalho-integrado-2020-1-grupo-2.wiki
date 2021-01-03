@@ -1,21 +1,6 @@
  ### Requisitos de Qualidade Do Software A partir de Perspectivas Arquiteturais <br>
 O presente documento tem como objetivo definir táticas de apoio a resolução de alguns problemas de qualidade identificados pela equipe de testes. São eles: <br>
 **Segurança** <br> 
-Authenticate the Principals: 
-•	Uso da tática para garantir que se tenha id’s únicos por sessão, não podendo haver a ocorrência de um mesmo id em mais de uma sessão. Essa é uma medida adotada para evitar ataques de força bruta.
-Authorize Acess:
-•	Uso da tática para garantir que o login do usuário seja autenticado em todas as rotas de acesso as quais aquele usuário possui permissão.
-
-Use Third-Party Security Infrastructure: 
-•	Uso da tática para autenticar o login de usuário com conta a partir de ferramentas de terceiros, como: Facebook, Google, Microsoft, etc.
-
-Ensure Information Secrecy:
-•	Uso da tática para garantir que informações confidenciais do sistema sejam acessadas apenas pelas contas que possuem permissão necessária de acesso. 
-
-Ensure Information Integrity:
-•	Uso da tática para implementação de funções criptográficas de hash para controle da integridade de senhas e outras informações confidenciais do sistema.
-
-
 **Confiabilidade** <br>
 **Performance** <br>
 Esses itens constituem diferentes perspectivas de software que são fundamentais para torná-lo confiável, seguro, e viável de se utilizar. Tais perspectivas impactam nas diferentes visões do sistema: Funcional, Informação, concorrência, e Operacional.
@@ -41,12 +26,16 @@ Por exemplo, a equipe de desenvolvimento juntamente com os arquitetos poderiam d
 Para isso, as equipes de PSW e Arquitetura poderiam ordenar as principais operações segundo uma prioridade e trabalhar em cima delas, levando em conta que, a melhoria em uma operação pode impactar negativamente em outra. Então, PSW deveria equilibrar isso. no geral, recomenda-se priorizar as operações que são chamadas com mais frequência. <br>
 
 ### Estabelecer prioridade de processamento
-
+Este item está relacionado com a otimização de processamento. Basicamente consiste em definir uma prioridade maior de processamento para as operações mais importantes, sem as quais o sistema não funcionaria direito ou que fizesse os usuários desistirem de usar o ClimaTempo. E em seguida definir uma prioridade menor para tarefas mais corriqueiras.
 
 
 ### Redução de gargalos
 Um sistema que possua diversas operações simultâneas é suscetível a gargalos. Gargalos nas operações causam problemas de desempenho, desperdício de recursos, e reduzem o desempenho do sistema, e pode afetar até sua disponibilidade. <br>
 Então se atentem ao uso adequado da infraestrutura do sistema, tais como servidores, bancos de dados. Aplicações grandes geralmente utilizam mais de um servidor, para garantir alta disponibilidade por exemplo. Para isso, o livro recomenda que possam ser adotadas técnicas de duplicação de elementos do sistema, tais como softwares, dados e hardware. Atentem-se também para questões de concorrência. A aplicação em produção deverá ser acessada por muitos usuários, senão milhões. Então, é importante provisionar uma quantidade de servidores adequada que suporte as requisições e possam responder em menor tempo possível. <br>
+
+
+
+
 
 
 
