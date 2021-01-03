@@ -6,4 +6,3 @@ Para testar o comportamento do sistema a partir do seu estresse, foram feitos in
 
 Com base nos resultados obtidos, que podem ser encontrados em formato de vídeo como evidências, podem ser realizadas as seguintes melhorias:
 * Alterar a Deleção de todas as cidades, usando uma query mais eficiente
-* Rever a chamada de API que retorna as informações de tempo
