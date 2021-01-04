@@ -4,7 +4,7 @@ Relatório de horas sprint 4
 
 Horas estimadas: 18
 
-Horas gastas:50,5
+Horas gastas:48,5
 
 **Cecilia Voronoff**: Sprint planning [2h], Verificação se os ajustes de arquitetura foram realizados no código-fonte (frontend) [1h], Escolha de táticas[6h] (táticas de Conformidade), 
 
