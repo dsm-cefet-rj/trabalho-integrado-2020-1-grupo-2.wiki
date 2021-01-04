@@ -16,3 +16,5 @@ Observação: O modelo adotado para o cálculo de valor agregado foi o 20/80, po
 | IDC (Índice de Desempenho de Prazos) | 1.076635514 |
 | VPR (Variação de Prazos)             | \-13.2      |
 | IDP (Índice de Desempenho de Prazos) | 0.929032258 |
+
+Link para [planilha](https://docs.google.com/spreadsheets/d/1zLaL8WzZFe2yWWh6lpL7BfxZ2D0lJBkENimoLNg7XCM/edit#gid=753386181).
