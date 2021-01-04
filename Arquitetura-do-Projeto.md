@@ -10,7 +10,7 @@ O projeto apresenta uma estrutura geral seguindo o padrão arquitetural de camad
 
 Além disso, podemos observar também uma sub-arquitetura no padrão MVC estruturando a camada de back-end. Nesse modelo arquitetural há uma divisão entre 3 camadas - modelo, visão e controle.<br>
 
-O projeto também faz de uso de APIs, então a comunicação entre o sistema e estas é feito usando adapters, que estão nos Slices de Cidade e Nota, na pasta /src/components, e no Sllice de Weather, na pasta /src/services.
+O projeto também faz de uso de APIs, então a comunicação entre o sistema e estas é feito usando o padrão adapter.
 
 
 ![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral2.png)
@@ -54,3 +54,4 @@ Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos 
 
 - Os arquivos que forem serviços, no caminho /front-end/src/services,devem ser renomeados como "nome_do_arquivo_service", para maior legibilidade do código e maior clareza para manutenções futuras
 
+- No front-end não está claro as responsabilidades dos módulos. Sugerimos alterar os nomes para "draw_pages" e "create_component"
