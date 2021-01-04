@@ -71,8 +71,10 @@ Horas estimadas: 47
 Horas gastas:38
 
 
-**Rodrigo Moreira**: Sprint planning [2h], Montagem do kanban [1h], Relatório de horas por pessoa [2h]
+**Rodrigo Moreira**: Sprint planning [2h], Montagem do kanban [1h],Relatório de horas por pessoa [2h]
+
 Horas estimadas: 5
+
 Horas gastas: 5
 
 
