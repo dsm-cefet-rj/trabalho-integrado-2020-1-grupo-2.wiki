@@ -1,4 +1,4 @@
- ### Requisitos de Qualidade Do Software A partir de Perspectivas Arquiteturais <br>
+### Requisitos de Qualidade Do Software A partir de Perspectivas Arquiteturais <br>
 O presente documento tem como objetivo definir táticas de apoio a resolução de alguns problemas de qualidade identificados pela equipe de testes. São eles: <br>
 ### **Segurança** <br>
 
@@ -22,7 +22,16 @@ O presente documento tem como objetivo definir táticas de apoio a resolução d
 
 * Uso da tática para implementação de funções criptográficas de hash para controle da integridade de senhas e outras informações confidenciais do sistema.
 
-**Confiabilidade** <br>
+###**Confiabilidade** <br>
+###**Implementar um Modelo de Disponibilidade do Sistema** <br>
+* Fazer uma análise de qual é o horário de menor uso do sistema, que servirá como guia para agendar backups e atualizações.
+
+###**Implementar Backup no Banco de Dados** <br>
+* Caso haja algum problema com o banco de dados, é importante haver um backup. Isso é importante principalmente em relação a funcionalidade do usuário escrever notas. Backups são lentos e custosos em termos de processamento, então sugerimos que sejam feitos semanalmente, no período sugerido pelo modelo de disponibilidade do sistema.
+
+###**Manter logs de transações** <br>
+* É importante manter um log com as transações feitas pelo usuário, para garantir que o backup do banco de dados seja confiável e esteja atualizado.
+
 ### **Performance** <br>
 Esses itens constituem diferentes perspectivas de software que são fundamentais para torná-lo confiável, seguro, e viável de se utilizar. Tais perspectivas impactam nas diferentes visões do sistema: Funcional, Informação, concorrência, e Operacional.
 
