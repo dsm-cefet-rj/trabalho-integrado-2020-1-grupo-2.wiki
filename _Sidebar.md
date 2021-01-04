@@ -22,7 +22,7 @@
 
 **Status Report**
 * [Status Report - 22/12/2020](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Status-Report---22-12-220)
-* [Status Report - 04/01/2021]()
+* [Status Report - 04/01/2021](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Status-Report---04-01-2021)
 
 **Histórias**
 
