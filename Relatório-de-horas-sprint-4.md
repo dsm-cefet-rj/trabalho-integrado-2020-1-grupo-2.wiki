@@ -16,7 +16,7 @@ Horas gastas:5
 
 Horas estimadas: 53
 
-Horas gastas:43
+Horas gastas:65
 
 **Gabriel da Silva**: Sprint planning [2h], Escolha de táticas[6h] (táticas de segurança)
 
