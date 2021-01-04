@@ -14,6 +14,12 @@
 * [Arquitetura](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Arquitetura-do-Projeto)
 * [Táticas para atender requisitos de qualidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Requisitos-de-qualidade-do-Software)
 
+**Documentação de Testes**
+* [Testes de usabilidade e Heurística](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Testes-de-Usabilidade-e-Heur%C3%ADsticas-para-interface-de-Usu%C3%A1rio)
+* [Requisitos não funcionais de Segurança](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Requisitos-Funcionais-de-Seguran%C3%A7a)
+* [Performance de Carga usando Lighthouse](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-de-Carga-usando-Lighthouse)
+* [Performance avaliada com o estresse do sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Performance-avaliada-com-o-estresse-do-sistema)
+
 **Status Report**
 * [Status Report - 22/12/2020](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/wiki/Status-Report---22-12-220)
 
