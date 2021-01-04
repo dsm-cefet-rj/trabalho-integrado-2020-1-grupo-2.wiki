@@ -10,6 +10,8 @@ O projeto apresenta uma estrutura geral seguindo o padrão arquitetural de camad
 
 Além disso, podemos observar também uma sub-arquitetura no padrão MVC estruturando a camada de back-end. Nesse modelo arquitetural há uma divisão entre 3 camadas - modelo, visão e controle.<br>
 
+O projeto também faz de uso de APIs, então a comunicação entre o sistema e estas é feito usando adapters, que estão nos Slices de Cidade e Nota, na pasta /src/components, e no Sllice de Weather, na pasta /src/services.
+
 
 ![Diagrama To Be and As Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/DiagramaGeral2.png)
 <br>    
@@ -30,8 +32,6 @@ A descrição das responsabilidades dos módulos está descrita na tabela abaixo
 |back-end/src/views      | Estrutura de renderização das classes                          |
 |back-end/src/middlewares| Proxy para erros                                               |
 
-*Adapter* - O projeto faz de uso de APIs, então sugerimos que a comunicação entre o sistema e estas seja feito usando adapters
-
 
 
 
@@ -48,11 +48,9 @@ No diagrama de sequência abaixo, descrevemos o caso de uso no qual o usuário a
 
 Acreditamos que a arquitetura usada no projeto está adequada, e não sugerimos alterações nessa parte.
 
-### Críticas
+### Críticas / Adequações Feitas
 
-- Na parte de Components, cada componente possui um arquivo nomeado "index.js". Isso gera confusão para os engenheiros e desenvolvedores que precisem trabalhar com o código-fonte, além de dificultar a manutenção do software. Sugerimos renomear esses arquivos .js com "componente_index"
+- Na parte de Components, cada componente possuia um arquivo nomeado "index.js". Isso foi corrigido, mas os testes unitários continuam todos nomeados index.unit.test.js
 
 - Os arquivos que forem serviços, no caminho /front-end/src/services,devem ser renomeados como "nome_do_arquivo_service", para maior legibilidade do código e maior clareza para manutenções futuras
 
-### Sugestões de Padrões de Projeto: <br>
-*DAO* - Sugerimos que operações envolvendo o banco de dados sejam implementadas usando DAOs, que é padrão para aplicações que utilizem persistência de dados
