@@ -30,18 +30,20 @@ Horas estimadas: 10
 
 Horas gastas:10
 
-**Jorge Gabriel**: Status report [5h], Sprint planning [2h]
+**Jorge Gabriel**: Status report [5h], Sprint planning [2h], Relatório de encerramento do projeto e lições aprendidas [2h]
 
-Horas estimadas: 7
-
-Horas gastas:8
-
-
-**Leandro Zirondi**: Burndown chart [1h], Sprint planning [2h], Report de Valor Agregado [6h]
 
 Horas estimadas: 9
 
-Horas gastas:9
+Horas gastas:10
+
+
+**Leandro Zirondi**: Burndown chart [1h], Sprint planning [2h], Report de Valor Agregado [6h],Relatório de encerramento do projeto e lições aprendidas [2h]
+
+
+Horas estimadas: 11
+
+Horas gastas:11
 
 
 **Lucas Hortale**: Ajustes no documento de Arquitetura [8h], Sprint planning [2h], 
@@ -71,11 +73,12 @@ Horas estimadas: 47
 Horas gastas:38
 
 
-**Rodrigo Moreira**: Sprint planning [2h], Montagem do kanban [1h],Relatório de horas por pessoa [2h]
+**Rodrigo Moreira**: Sprint planning [2h], Montagem do kanban [1h],Relatório de horas por pessoa [2h], Relatório de encerramento do projeto e lições aprendidas [2h]
 
-Horas estimadas: 5
 
-Horas gastas: 5
+Horas estimadas: 7
+
+Horas gastas: 7
 
 
 **Vitoria Santos**: Sprint planning [2h], Escolha de táticas[6h] (táticas de Performance)
