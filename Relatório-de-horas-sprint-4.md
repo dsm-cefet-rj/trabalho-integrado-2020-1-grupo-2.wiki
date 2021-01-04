@@ -68,7 +68,7 @@ Horas gastas:35
 
 **Ricardo Castro**: Segurança: Broken Authentication [10h], Segurança: Broken Access Control [8h], Segurança: Sensitive data exposure [8h], Segurança: Using components with known vulnerabilities [8h], [Segurança]: Não há ferramenta para atualização constante das dependências instaladas [1h], [Segurança]: vulnerabilidades conhecidas do React [1h], [Segurança]: vulnerabilidades conhecidas do CORS [1h], [Segurança]: Não há verificação de tentativa de acesso de páginas reservadas por meio de URL [1h], [Segurança]: Não há verificação de login de usuário para criação de notas [1h], [Segurança]: Não há verificação de login de usuário na API do backend [1h], [Segurança]: Não há criptografia sendo usada no código [1h], [Segurança]: Rotatividade de chaves de criptografia e uso de chaves fortes [1h], [Segurança]: IDs de sessões na URL, repetidos ou não invalidados [1h], [Segurança]: Permitir ataque de força bruta e outros ataques automatizados [1h], Sprint planning [2h]
 
-Horas estimadas: 47
+Horas estimadas: 46
 
 Horas gastas:38
 
