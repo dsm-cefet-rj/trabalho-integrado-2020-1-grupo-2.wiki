@@ -20,7 +20,8 @@ A descrição das responsabilidades dos módulos está descrita na tabela abaixo
 |----|----|
 |front-end/cypress       | Testes do sistema                                              |
 |front-end/src           | Interface com o usuário                                        |
-|front-end/src/pages     | Renderizar as telas da aplicação                               |
+|front-end/src/pages     | Renderizar as telas da aplicação   |
+||Testes unitários e de integração                            |
 |front-end/src/services  | API que relata a previsão do tempo para as cidades selecionadas|
 |front-end/src/components| Criação dos elementos do sistema|
 ||Testes unitários dos elementos na pasta front-end/src          |
