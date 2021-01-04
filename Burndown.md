@@ -33,3 +33,14 @@
 ## Sprint 3
 
 ![Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/Spirnt3/Burndown_Chart.jpg)
+
+## Sprint 4
+
+### Burndown Chart
+![Burndown Chart](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/Spirnt4/Burndown.jpg)
+
+### Report do valor agregado
+
+![Report do valor agregado](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-2/blob/main/docs/Spirnt4/Report_de_valor_agregado.jpg)
+
+
